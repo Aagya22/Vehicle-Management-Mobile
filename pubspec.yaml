@@ -30,10 +30,45 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: any
 
-  # The following adds the Cupertino Icons font to your application.
-  # Use with the CupertinoIcons class for iOS style icons.
+  # Core architecture (same stack as engagement-app)
+  flutter_bloc: ^9.1.1
+  equatable: ^2.0.8
+  auto_route: ^11.1.0
+  dio: ^5.3.2
+  pretty_dio_logger: ^1.4.0
+  logger: ^2.7.0
+  collection: ^1.19.1
+
+  # Storage
+  flutter_secure_storage: ^10.0.0
+  shared_preferences: ^2.5.5
+  path_provider: ^2.1.5
+
+  # Device / platform
+  connectivity_plus: ^7.1.0
+  permission_handler: ^12.0.1
+  image_picker: ^1.1.2
+  # 12.4.0+ requires Xcode 26.1.1. Keep pinned (same as engagement-app).
+  device_info_plus: 12.3.0
+  package_info_plus: ^9.0.1
+  url_launcher: ^6.3.2
+  in_app_update: ^4.2.5
+  upgrader: ^13.5.0
+
+  # UI
   cupertino_icons: ^1.0.8
+  flutter_svg: ^2.2.4
+  cached_network_image: ^3.4.1
+  shimmer: ^3.0.0
+  pin_code_fields: ^9.4.0
+
+  # Nepal-specific: BS (Bikram Sambat) dates, Nepali numerals
+  nepali_utils: ^3.0.0
+
 
 dev_dependencies:
   flutter_test:
@@ -45,6 +80,8 @@ dev_dependencies:
   # package. See that file for information about deactivating specific lint
   # rules and activating additional ones.
   flutter_lints: ^6.0.0
+  auto_route_generator: ^10.4.0
+  build_runner: ^2.4.12
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
