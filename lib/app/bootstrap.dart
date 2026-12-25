@@ -1,44 +1,40 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:sawari/common/settings/app_settings_cubit.dart';
+import 'package:sawari/core/navigation/app_router.dart';
+import 'package:sawari/core/wrapper/multi_repository_wrapper.dart';
+import 'package:sawari/l10n/app_localizations.dart';
 
 Future<void> bootstrap() async {
   // Initialize Flutter
   WidgetsFlutterBinding.ensureInitialized();
 
-  // Configure system UI
-  // await SystemUiConfig.configure();
-
   await SystemChrome.setPreferredOrientations([DeviceOrientation.portraitUp]);
 
-  // Initialize dependencies
-  // final apiProvider = ApiProvider(
-  //   baseUrl: AppConfig.baseUrl,
-  // );
-
-  // final authRepository = AuthRepository(
-  //   apiProvider: apiProvider,
-  //   secureStorage: SecureStorage(),
-  // );
-
-  // AuthSessionSync.configure(
-  //   authRepository: authRepository,
-  // );
-
   // Start application
-  runApp(
-    // SyauSathiApp(
-    //   apiProvider: apiProvider,
-    //   authRepository: authRepository,
-    //   settingsCubit: AppSettingsCubit(),
-    // ),
-  );
+  runApp(SawariApp(appSetting: AppSettingsCubit()));
 }
 
 class SawariApp extends StatelessWidget {
-  const new({super.key});
+  final AppSettingsCubit appSetting;
+  const SawariApp({super.key, required this.appSetting});
 
+  static final AppRouter _appRouter = AppRouter();
   @override
   Widget build(BuildContext context) {
-    return const Placeholder();
+    return MultiRepositoryWrapper(
+      child: BlocProvider<AppSettingsCubit>.value(
+        value: appSetting,
+        child: BlocBuilder<AppSettingsCubit, AppSettingsState>(
+          builder: ((context, setting) => MaterialApp.router(
+            locale: setting.effectiveLocale,
+            supportedLocales: AppSettingsCubit.supportedLocales,
+            localizationsDelegates: AppLocalizations.localizationsDelegates,
+            routerConfig: _appRouter.config(),
+          )),
+        ),
+      ),
+    );
   }
 }
