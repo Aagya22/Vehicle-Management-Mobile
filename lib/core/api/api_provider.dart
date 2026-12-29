@@ -1,3 +1,5 @@
+import 'package:sawari/core/api/mock_auth_interceptor.dart';
+import 'package:sawari/core/config/config.dart';
 import 'package:dio/dio.dart';
 import 'package:sawari/core/navigation/app_navigator.dart';
 import 'package:sawari/features/auth/services/auth_session_sync.dart';
@@ -6,6 +8,7 @@ class ApiProvider {
   ApiProvider({required String baseUrl})
     : dio = Dio(_options(baseUrl)),
       plain = Dio(_options(baseUrl)) {
+    if (useMocks) plain.interceptors.add(MockAuthInterceptor());
     dio.interceptors.add(
       QueuedInterceptorsWrapper(onRequest: _onRequest, onError: _onError),
     );

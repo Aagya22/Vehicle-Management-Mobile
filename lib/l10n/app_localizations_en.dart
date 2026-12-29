@@ -89,4 +89,167 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get logOut => 'Log out';
+
+  @override
+  String get navHome => 'Home';
+
+  @override
+  String get navExplore => 'Explore';
+
+  @override
+  String get navBookings => 'My Bookings';
+
+  @override
+  String get navFavorites => 'Favorites';
+
+  @override
+  String get navProfile => 'Profile';
+
+  @override
+  String get namaste => 'Namaste';
+
+  @override
+  String get whereTo => 'Where are you headed?';
+
+  @override
+  String get findVehicles => 'Find vehicles';
+
+  @override
+  String get recommended => 'Recommended';
+
+  @override
+  String get loadFailed => 'Could not load. Tap to retry';
+
+  @override
+  String get noMatch => 'No vehicles match your filters.';
+
+  @override
+  String get cheapest => 'Cheapest first';
+
+  @override
+  String get any => 'Any';
+
+  @override
+  String get details => 'Vehicle details';
+
+  @override
+  String get transmission => 'Transmission';
+
+  @override
+  String get fuel => 'Fuel';
+
+  @override
+  String get seats => 'Seats';
+
+  @override
+  String get owner => 'Owner';
+
+  @override
+  String get perDay => 'Price per day';
+
+  @override
+  String get deposit => 'Security deposit';
+
+  @override
+  String get saved => 'Saved vehicles';
+
+  @override
+  String get saveHint => 'Tap the heart on a vehicle to save it.';
+
+  @override
+  String get upcoming => 'Upcoming';
+
+  @override
+  String get active => 'Active';
+
+  @override
+  String get completed => 'Completed';
+
+  @override
+  String get cancelled => 'Cancelled';
+
+  @override
+  String get confirmed => 'Confirmed';
+
+  @override
+  String get pending => 'Pending approval';
+
+  @override
+  String get approved => 'Approved';
+
+  @override
+  String get noBookings => 'No bookings here yet.';
+
+  @override
+  String get customer => 'Customer';
+
+  @override
+  String get soon => 'Coming in a later step';
+
+  @override
+  String get logOutAsk => 'Log out?';
+
+  @override
+  String get goBack => 'Go back';
+
+  @override
+  String get editProfile => 'Edit profile';
+
+  @override
+  String get notifications => 'Notifications';
+
+  @override
+  String get accountSettings => 'Account settings';
+
+  @override
+  String get help => 'Help and support';
+
+  @override
+  String get bookNow => 'Book now';
+
+  @override
+  String get bookVehicle => 'Book vehicle';
+
+  @override
+  String get chooseDates => 'Choose dates';
+
+  @override
+  String get rent => 'Rent';
+
+  @override
+  String get total => 'Total';
+
+  @override
+  String get acceptPolicies => 'I accept the rental policies';
+
+  @override
+  String get sendRequest => 'Send booking request';
+
+  @override
+  String get bookingStatus => 'Booking status';
+
+  @override
+  String get retry => 'Retry';
+
+  @override
+  String get reference => 'Reference';
+
+  @override
+  String get pendingText =>
+      'Waiting for the owner. You pay nothing until approved.';
+
+  @override
+  String get checkStatus => 'Check status';
+
+  @override
+  String get payNow => 'Pay now';
+
+  @override
+  String get payment => 'Payment';
+
+  @override
+  String get paymentDone => 'Payment successful';
+
+  @override
+  String get paymentFailed => 'Payment failed. Try again.';
 }

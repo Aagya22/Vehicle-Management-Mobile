@@ -16,6 +16,8 @@ class SplashCubit extends Cubit<SplashDestination> {
   Future<void> start() async {
     await Future<void>.delayed(const Duration(milliseconds: 1200));
     var next = SplashDestination.login;
+    // var next = SplashDestination.home;
+
     try {
       if (authRepository.isAuthenticated) {
         next = SplashDestination.home;

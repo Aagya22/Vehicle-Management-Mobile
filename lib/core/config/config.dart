@@ -1,3 +1,5 @@
+const useMocks = bool.fromEnvironment('USE_MOCKS', defaultValue: true);
+
 enum Environment { production, staging, dev, local }
 
 class Env {

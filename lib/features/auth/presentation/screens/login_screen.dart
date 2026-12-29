@@ -36,8 +36,7 @@ class _LoginScreenState extends State<LoginScreen> {
           AuthFormCubit(authRepository: context.read<AuthRepository>()),
       child: BlocListener<AuthFormCubit, AuthFormState>(
         listener: (context, s) {
-          if (s.success)
-            context.router.replaceAll([const HomePlaceholderRoute()]);
+          if (s.success) context.router.replaceAll([const HomeRoute()]);
         },
         child: Scaffold(
           body: SafeArea(

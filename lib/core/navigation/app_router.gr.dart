@@ -11,17 +11,143 @@
 part of 'app_router.dart';
 
 /// generated route for
-/// [HomePlaceholderScreen]
-class HomePlaceholderRoute extends PageRouteInfo<void> {
-  const HomePlaceholderRoute({List<PageRouteInfo>? children})
-    : super(HomePlaceholderRoute.name, initialChildren: children);
+/// [BookingFormScreen]
+class BookingFormRoute extends PageRouteInfo<BookingFormRouteArgs> {
+  BookingFormRoute({
+    Key? key,
+    required Vehicle vehicle,
+    List<PageRouteInfo>? children,
+  }) : super(
+         BookingFormRoute.name,
+         args: BookingFormRouteArgs(key: key, vehicle: vehicle),
+         initialChildren: children,
+       );
 
-  static const String name = 'HomePlaceholderRoute';
+  static const String name = 'BookingFormRoute';
 
   static PageInfo page = PageInfo(
     name,
     builder: (data) {
-      return const HomePlaceholderScreen();
+      final args = data.argsAs<BookingFormRouteArgs>();
+      return BookingFormScreen(key: args.key, vehicle: args.vehicle);
+    },
+  );
+}
+
+class BookingFormRouteArgs {
+  const BookingFormRouteArgs({this.key, required this.vehicle});
+
+  final Key? key;
+
+  final Vehicle vehicle;
+
+  @override
+  String toString() {
+    return 'BookingFormRouteArgs{key: $key, vehicle: $vehicle}';
+  }
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) return true;
+    if (other is! BookingFormRouteArgs) return false;
+    return key == other.key && vehicle == other.vehicle;
+  }
+
+  @override
+  int get hashCode => key.hashCode ^ vehicle.hashCode;
+}
+
+/// generated route for
+/// [BookingStatusScreen]
+class BookingStatusRoute extends PageRouteInfo<BookingStatusRouteArgs> {
+  BookingStatusRoute({
+    Key? key,
+    required String id,
+    List<PageRouteInfo>? children,
+  }) : super(
+         BookingStatusRoute.name,
+         args: BookingStatusRouteArgs(key: key, id: id),
+         initialChildren: children,
+       );
+
+  static const String name = 'BookingStatusRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      final args = data.argsAs<BookingStatusRouteArgs>();
+      return BookingStatusScreen(key: args.key, id: args.id);
+    },
+  );
+}
+
+class BookingStatusRouteArgs {
+  const BookingStatusRouteArgs({this.key, required this.id});
+
+  final Key? key;
+
+  final String id;
+
+  @override
+  String toString() {
+    return 'BookingStatusRouteArgs{key: $key, id: $id}';
+  }
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) return true;
+    if (other is! BookingStatusRouteArgs) return false;
+    return key == other.key && id == other.id;
+  }
+
+  @override
+  int get hashCode => key.hashCode ^ id.hashCode;
+}
+
+/// generated route for
+/// [BookingsScreen]
+class BookingsRoute extends PageRouteInfo<void> {
+  const BookingsRoute({List<PageRouteInfo>? children})
+    : super(BookingsRoute.name, initialChildren: children);
+
+  static const String name = 'BookingsRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      return const BookingsScreen();
+    },
+  );
+}
+
+/// generated route for
+/// [FavoritesScreen]
+class FavoritesRoute extends PageRouteInfo<void> {
+  const FavoritesRoute({List<PageRouteInfo>? children})
+    : super(FavoritesRoute.name, initialChildren: children);
+
+  static const String name = 'FavoritesRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      return const FavoritesScreen();
+    },
+  );
+}
+
+/// generated route for
+/// [HomeScreen]
+class HomeRoute extends PageRouteInfo<void> {
+  const HomeRoute({List<PageRouteInfo>? children})
+    : super(HomeRoute.name, initialChildren: children);
+
+  static const String name = 'HomeRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      return const HomeScreen();
     },
   );
 }
@@ -43,6 +169,22 @@ class LoginRoute extends PageRouteInfo<void> {
 }
 
 /// generated route for
+/// [MainShellScreen]
+class MainShellRoute extends PageRouteInfo<void> {
+  const MainShellRoute({List<PageRouteInfo>? children})
+    : super(MainShellRoute.name, initialChildren: children);
+
+  static const String name = 'MainShellRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      return const MainShellScreen();
+    },
+  );
+}
+
+/// generated route for
 /// [OnboardingScreen]
 class OnboardingRoute extends PageRouteInfo<void> {
   const OnboardingRoute({List<PageRouteInfo>? children})
@@ -54,6 +196,69 @@ class OnboardingRoute extends PageRouteInfo<void> {
     name,
     builder: (data) {
       return const OnboardingScreen();
+    },
+  );
+}
+
+/// generated route for
+/// [PaymentScreen]
+class PaymentRoute extends PageRouteInfo<PaymentRouteArgs> {
+  PaymentRoute({
+    Key? key,
+    required Booking booking,
+    List<PageRouteInfo>? children,
+  }) : super(
+         PaymentRoute.name,
+         args: PaymentRouteArgs(key: key, booking: booking),
+         initialChildren: children,
+       );
+
+  static const String name = 'PaymentRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      final args = data.argsAs<PaymentRouteArgs>();
+      return PaymentScreen(key: args.key, booking: args.booking);
+    },
+  );
+}
+
+class PaymentRouteArgs {
+  const PaymentRouteArgs({this.key, required this.booking});
+
+  final Key? key;
+
+  final Booking booking;
+
+  @override
+  String toString() {
+    return 'PaymentRouteArgs{key: $key, booking: $booking}';
+  }
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) return true;
+    if (other is! PaymentRouteArgs) return false;
+    return key == other.key && booking == other.booking;
+  }
+
+  @override
+  int get hashCode => key.hashCode ^ booking.hashCode;
+}
+
+/// generated route for
+/// [ProfileScreen]
+class ProfileRoute extends PageRouteInfo<void> {
+  const ProfileRoute({List<PageRouteInfo>? children})
+    : super(ProfileRoute.name, initialChildren: children);
+
+  static const String name = 'ProfileRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      return const ProfileScreen();
     },
   );
 }
@@ -75,6 +280,52 @@ class RegisterRoute extends PageRouteInfo<void> {
 }
 
 /// generated route for
+/// [SearchScreen]
+class SearchRoute extends PageRouteInfo<SearchRouteArgs> {
+  SearchRoute({Key? key, String? type, List<PageRouteInfo>? children})
+    : super(
+        SearchRoute.name,
+        args: SearchRouteArgs(key: key, type: type),
+        initialChildren: children,
+      );
+
+  static const String name = 'SearchRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      final args = data.argsAs<SearchRouteArgs>(
+        orElse: () => const SearchRouteArgs(),
+      );
+      return SearchScreen(key: args.key, type: args.type);
+    },
+  );
+}
+
+class SearchRouteArgs {
+  const SearchRouteArgs({this.key, this.type});
+
+  final Key? key;
+
+  final String? type;
+
+  @override
+  String toString() {
+    return 'SearchRouteArgs{key: $key, type: $type}';
+  }
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) return true;
+    if (other is! SearchRouteArgs) return false;
+    return key == other.key && type == other.type;
+  }
+
+  @override
+  int get hashCode => key.hashCode ^ type.hashCode;
+}
+
+/// generated route for
 /// [SplashScreen]
 class SplashRoute extends PageRouteInfo<void> {
   const SplashRoute({List<PageRouteInfo>? children})
@@ -88,4 +339,51 @@ class SplashRoute extends PageRouteInfo<void> {
       return const SplashScreen();
     },
   );
+}
+
+/// generated route for
+/// [VehicleDetailsScreen]
+class VehicleDetailsRoute extends PageRouteInfo<VehicleDetailsRouteArgs> {
+  VehicleDetailsRoute({
+    Key? key,
+    required String id,
+    List<PageRouteInfo>? children,
+  }) : super(
+         VehicleDetailsRoute.name,
+         args: VehicleDetailsRouteArgs(key: key, id: id),
+         initialChildren: children,
+       );
+
+  static const String name = 'VehicleDetailsRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      final args = data.argsAs<VehicleDetailsRouteArgs>();
+      return VehicleDetailsScreen(key: args.key, id: args.id);
+    },
+  );
+}
+
+class VehicleDetailsRouteArgs {
+  const VehicleDetailsRouteArgs({this.key, required this.id});
+
+  final Key? key;
+
+  final String id;
+
+  @override
+  String toString() {
+    return 'VehicleDetailsRouteArgs{key: $key, id: $id}';
+  }
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) return true;
+    if (other is! VehicleDetailsRouteArgs) return false;
+    return key == other.key && id == other.id;
+  }
+
+  @override
+  int get hashCode => key.hashCode ^ id.hashCode;
 }

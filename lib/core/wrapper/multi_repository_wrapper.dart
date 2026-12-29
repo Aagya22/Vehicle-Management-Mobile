@@ -1,10 +1,16 @@
+import 'package:sawari/core/api/api_provider.dart';
+import 'package:sawari/features/auth/data/auth_repository_impl.dart';
+import 'package:sawari/features/booking/domain/booking.dart';
+import 'package:sawari/features/booking/data/booking_repository_impl.dart';
+import 'package:sawari/features/onboarding/data/onboarding_repository_impl.dart';
+import 'package:sawari/features/profile/data/profile_repository.dart';
+import 'package:sawari/features/vehicle/domain/vehicle_repository.dart';
+import 'package:sawari/features/vehicle/data/vehicle_data_source.dart';
+import 'package:sawari/features/vehicle/data/vehicle_repository_impl.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:sawari/core/api/api_provider.dart';
 import 'package:sawari/core/config/config.dart';
 import 'package:sawari/core/storage/secure_storage.dart';
-import 'package:sawari/features/auth/data/auth_repository_impl.dart';
-import 'package:sawari/features/onboarding/data/onboarding_repository_impl.dart';
 
 /// App-wide DI. Register every feature repository here (lazy).
 class MultiRepositoryWrapper extends StatelessWidget {
@@ -32,6 +38,23 @@ class MultiRepositoryWrapper extends StatelessWidget {
       RepositoryProvider<AuthRepository>.value(value: authRepository),
       RepositoryProvider<OnboardingRepository>(
         create: (_) => OnboardingRepository(),
+      ),
+      RepositoryProvider<VehicleRepository>(
+        create: (_) => VehicleRepositoryImpl(
+          useMocks
+              ? MockVehicleDataSource()
+              : ApiVehicleDataSource(apiProvider.dio),
+        ),
+      ),
+      RepositoryProvider<BookingRepository>(
+        create: (_) => useMocks
+            ? MockBookingRepository()
+            : ApiBookingRepository(apiProvider.dio),
+      ),
+      RepositoryProvider<ProfileRepository>(
+        create: (_) => useMocks
+            ? MockProfileRepository()
+            : ApiProfileRepository(apiProvider.dio),
       ),
     ],
     child: child,

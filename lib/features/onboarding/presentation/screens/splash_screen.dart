@@ -25,7 +25,7 @@ class SplashScreen extends StatelessWidget {
         listener: (context, to) => context.router.replaceAll([
           switch (to) {
             SplashDestination.onboarding => const OnboardingRoute(),
-            SplashDestination.home => const HomePlaceholderRoute(),
+            SplashDestination.home => const HomeRoute(),
             _ => const LoginRoute(),
           },
         ]),

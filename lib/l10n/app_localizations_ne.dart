@@ -89,4 +89,167 @@ class AppLocalizationsNe extends AppLocalizations {
 
   @override
   String get logOut => 'लग आउट';
+
+  @override
+  String get navHome => 'गृह';
+
+  @override
+  String get navExplore => 'खोज्नुहोस्';
+
+  @override
+  String get navBookings => 'मेरा बुकिङ';
+
+  @override
+  String get navFavorites => 'मनपर्ने';
+
+  @override
+  String get navProfile => 'प्रोफाइल';
+
+  @override
+  String get namaste => 'नमस्ते';
+
+  @override
+  String get whereTo => 'कहाँ जाँदै हुनुहुन्छ?';
+
+  @override
+  String get findVehicles => 'सवारी खोज्नुहोस्';
+
+  @override
+  String get recommended => 'सिफारिस गरिएका';
+
+  @override
+  String get loadFailed => 'लोड हुन सकेन। फेरि प्रयास गर्नुहोस्';
+
+  @override
+  String get noMatch => 'फिल्टरसँग मिल्ने सवारी भेटिएन।';
+
+  @override
+  String get cheapest => 'सस्तो पहिले';
+
+  @override
+  String get any => 'जुनसुकै';
+
+  @override
+  String get details => 'सवारी विवरण';
+
+  @override
+  String get transmission => 'गियर';
+
+  @override
+  String get fuel => 'इन्धन';
+
+  @override
+  String get seats => 'सिट';
+
+  @override
+  String get owner => 'मालिक';
+
+  @override
+  String get perDay => 'प्रति दिन भाडा';
+
+  @override
+  String get deposit => 'धरौटी';
+
+  @override
+  String get saved => 'सेभ गरिएका सवारी';
+
+  @override
+  String get saveHint => 'सेभ गर्न सवारीको मुटु चिन्ह थिच्नुहोस्।';
+
+  @override
+  String get upcoming => 'आगामी';
+
+  @override
+  String get active => 'चालु';
+
+  @override
+  String get completed => 'सम्पन्न';
+
+  @override
+  String get cancelled => 'रद्द';
+
+  @override
+  String get confirmed => 'पक्का भयो';
+
+  @override
+  String get pending => 'स्वीकृति बाँकी';
+
+  @override
+  String get approved => 'स्वीकृत';
+
+  @override
+  String get noBookings => 'अहिलेसम्म कुनै बुकिङ छैन।';
+
+  @override
+  String get customer => 'ग्राहक';
+
+  @override
+  String get soon => 'पछि आउँदैछ';
+
+  @override
+  String get logOutAsk => 'लग आउट गर्ने?';
+
+  @override
+  String get goBack => 'पछाडि जानुहोस्';
+
+  @override
+  String get editProfile => 'प्रोफाइल सम्पादन';
+
+  @override
+  String get notifications => 'सूचनाहरू';
+
+  @override
+  String get accountSettings => 'खाता सेटिङ';
+
+  @override
+  String get help => 'सहायता';
+
+  @override
+  String get bookNow => 'बुक गर्नुहोस्';
+
+  @override
+  String get bookVehicle => 'सवारी बुक';
+
+  @override
+  String get chooseDates => 'मिति छान्नुहोस्';
+
+  @override
+  String get rent => 'भाडा';
+
+  @override
+  String get total => 'जम्मा';
+
+  @override
+  String get acceptPolicies => 'म भाडाका सर्तहरू स्वीकार गर्छु';
+
+  @override
+  String get sendRequest => 'बुकिङ अनुरोध पठाउनुहोस्';
+
+  @override
+  String get bookingStatus => 'बुकिङ स्थिति';
+
+  @override
+  String get retry => 'फेरि प्रयास गर्नुहोस्';
+
+  @override
+  String get reference => 'सन्दर्भ नम्बर';
+
+  @override
+  String get pendingText =>
+      'मालिकको स्वीकृति पर्खँदै। स्वीकृत नभएसम्म तिर्नुपर्दैन।';
+
+  @override
+  String get checkStatus => 'स्थिति हेर्नुहोस्';
+
+  @override
+  String get payNow => 'अहिले तिर्नुहोस्';
+
+  @override
+  String get payment => 'भुक्तानी';
+
+  @override
+  String get paymentDone => 'भुक्तानी सफल भयो';
+
+  @override
+  String get paymentFailed => 'भुक्तानी असफल भयो। फेरि प्रयास गर्नुहोस्।';
 }
