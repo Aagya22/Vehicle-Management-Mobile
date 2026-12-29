@@ -1,5 +1,6 @@
 import 'package:auto_route/auto_route.dart';
 import 'package:flutter/material.dart';
+import 'package:sawari/core/navigation/app_router.dart';
 import 'package:sawari/core/utils/toast_message_util.dart';
 
 /// Central navigation service (engagement-app pattern).
@@ -28,6 +29,11 @@ class AppNavigator {
       if (_navigatorKey.currentState?.overlay != null) return;
       await Future<void>.delayed(const Duration(milliseconds: 50));
     }
+  }
+
+  static void toLogin() {
+    final context = _navigatorKey.currentContext;
+    if (context != null) context.router.root.replaceAll([const LoginRoute()]);
   }
 
   static Future<T?> push<T extends Object?>(PageRouteInfo route) =>

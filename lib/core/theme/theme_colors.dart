@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:sawari/core/theme/app_colors.dart';
 
-/// App-wide theme colors — Syau Sathi brand palette (see app_colors.dart).
+/// App-wide theme colors — SAWARI brand palette (see app_colors.dart).
 class ThemeColors {
   ThemeColors._();
 
@@ -26,7 +26,7 @@ class ThemeColors {
   // ── Gray / neutral scale ────────────────────────────────────────────────
 
   static const Color lightGrey = AppColors.outlineVariant;
-  static const Color lighterGrey = AppColors.surfaceContainerLow;
+  static const Color lighterGrey = AppColors.surfaceContainerHighest;
   static const Color grey = AppColors.outline;
   static const Color midGrayColor = AppColors.border;
   static const Color darkGrey = AppColors.onSurfaceVariant;
@@ -34,20 +34,20 @@ class ThemeColors {
   // ── Status ──────────────────────────────────────────────────────────────
 
   static const Color red = AppColors.destructive;
-  static const Color darkRed = Color(0xFFB71C1C);
+  static const Color darkRed = Color(0xFF8C1D18);
   static const Color green = AppColors.success;
-  static const Color darkGreen = Color(0xFF0A7A6A);
-  static const Color lightGreen = Color(0xFFE6FAF6);
-  static const Color yellow = Color(0xFFE1AD01);
-  static const Color textGreenColor = Color(0xFF0FA992);
+  static const Color darkGreen = AppColors.successText;
+  static const Color lightGreen = AppColors.successTint;
+  static const Color yellow = AppColors.tertiary;
+  static const Color textGreenColor = AppColors.success;
 
   // ── Accent / legacy aliases ─────────────────────────────────────────────
 
   static const Color pinkColor = AppColors.tertiary;
   static const Color blueShadowColor = AppColors.primaryFixed;
   static const Color greenShadowColor = AppColors.primaryFixedDim;
-  static const Color lightYellow = AppColors.primaryFixed;
-  static const Color lightRedColor = Color(0xFFFFEBEE);
+  static const Color lightYellow = AppColors.warningTint;
+  static const Color lightRedColor = AppColors.errorTint;
   static const Color lightPurpleColor = AppColors.surfaceContainerHighest;
   static const Color primaryShadowColor = AppColors.primaryFixedDim;
   static const Color blueLight = AppColors.primaryFixed;
@@ -74,28 +74,29 @@ class ThemeColors {
   static const MaterialColor primaryAccentColor = MaterialColor(
     _accentValue,
     <int, Color>{
-      100: Color(0xFFF5EAF8),
+      100: Color(0xFFFDF0D2),
       200: Color(_accentValue),
-      400: Color(0xFFA55EBE),
-      700: Color(0xFF7F3F97),
+      400: Color(0xFFD99210),
+      700: Color(0xFF8F5A00),
     },
   );
-  static const int _accentValue = 0xFFE4C4F0;
+  static const int _accentValue = 0xFFF2A81D;
 
+  /// Neutral mist scale (keeps the legacy "cream" name).
   static const MaterialColor creamMaterialColor = MaterialColor(
     _creamValue,
     <int, Color>{
-      50: Color(0xFFFAF9FB),
-      100: Color(0xFFF6F2F8),
-      200: Color(0xFFEFE9F2),
-      300: Color(0xFFE4D9E8),
-      400: Color(0xFFCCBDD1),
+      50: Color(0xFFFAFBFB),
+      100: Color(0xFFF5F7F6),
+      200: Color(0xFFE9EDEC),
+      300: Color(0xFFDCE3E0),
+      400: Color(0xFFC5D0CC),
       500: Color(_creamValue),
-      600: Color(0xFF8E7198),
-      700: Color(0xFF6F5478),
-      800: Color(0xFF4E3956),
-      900: Color(0xFF2D2032),
+      600: Color(0xFF7A8A85),
+      700: Color(0xFF55645F),
+      800: Color(0xFF34423E),
+      900: Color(0xFF14211F),
     },
   );
-  static const int _creamValue = 0xFFF6F0F8;
+  static const int _creamValue = 0xFFA3B1AC;
 }

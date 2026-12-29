@@ -1,3 +1,4 @@
 import 'package:sawari/app/bootstrap.dart';
+import 'package:sawari/core/config/config.dart';
 
-void main() => bootstrap();
+Future<void> main() => bootstrap(Environment.production);

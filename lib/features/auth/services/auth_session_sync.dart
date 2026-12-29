@@ -1,3 +1,5 @@
+import 'package:sawari/features/auth/data/auth_repository_impl.dart';
+
 /// Global access to [AuthRepository] for layers without a BuildContext
 /// (e.g. the Dio interceptor). Configured once in bootstrap.
 class AuthSessionSync {

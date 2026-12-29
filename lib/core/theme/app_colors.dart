@@ -1,141 +1,129 @@
 import 'package:flutter/material.dart';
 
-/// Syau Sathi brand palette — "Colour system v2 · Himalayan Heritage"
-/// (Claude Design project: Syau Sathi — Modern Landing Page → Colour system v2).
-///
-/// Royal apple red for action, mountain pine for trust, harvest gold for small
-/// highlights, white + linen for reading. Every approved text pair passes WCAG AA.
-///
-/// Rules from the design:
-/// - Harvest Gold is a highlight on Pine only (5.0:1) — never text on white.
-/// - Illustration colours are for drawings only, never text.
-/// - Status tints are always paired with the text colour noted beside them.
-///
-/// Field names in the "Material role aliases" block match engagement-app so the
-/// shared widgets in lib/common/widgets keep working unchanged.
+/// Field names in the "Material role aliases" block stay the same as in the
+/// reference palette, so shared widgets keep working unchanged.
 abstract final class AppColors {
   // ── Brand ───────────────────────────────────────────────────────────────
-  /// Royal Apple · शाही स्याउ रातो — primary buttons, accent words, logo apple.
-  static const Color royalApple = Color(0xFF9E1B32);
+  /// Pine — primary buttons, links, active navigation.
+  static const Color pine = Color(0xFF0F4C45);
 
-  /// Wine · वाइन रातो — hover/pressed, mountain shapes on red.
-  static const Color wine = Color(0xFF7E1427);
+  /// Deep Pine — hover / pressed.
+  static const Color deepPine = Color(0xFF0A3832);
 
-  /// Mountain Pine · हिमाली सल्लो — headings, dark sections, footer.
-  static const Color mountainPine = Color(0xFF1E3B2F);
+  /// Ridge — road and hill shapes on pine.
+  static const Color ridge = Color(0xFF1C635A);
 
-  /// Harvest Gold · फसल सुनौलो — small highlights on Pine only.
-  static const Color harvestGold = Color(0xFFD99A2B);
-
-  /// Orchard Leaf · बगैचा पात — eyebrows, icons, success text.
-  static const Color orchardLeaf = Color(0xFF4F6B43);
-
-  /// Wheat — light text on Pine (9.2:1).
-  static const Color wheat = Color(0xFFE9DFC9);
+  /// Marigold · सयपत्री — accent, avatar, highlights.
+  static const Color marigold = Color(0xFFF2A81D);
 
   // ── Neutrals ────────────────────────────────────────────────────────────
   static const Color white = Color(0xFFFFFFFF);
 
-  /// Linen · सुती — alternate sections, form panels, page background.
-  static const Color linen = Color(0xFFF6F1E7);
+  /// Mist — page background.
+  static const Color mist = Color(0xFFF5F7F6);
 
-  /// Sand Line · बालुवा रेखा — borders and dividers.
-  static const Color sandLine = Color(0xFFE8E0D0);
+  /// Fog Line — borders and dividers.
+  static const Color fogLine = Color(0xFFDCE3E0);
 
-  /// Ink · मसी — body text.
-  static const Color ink = Color(0xFF1B1B18);
+  /// Ink — headings and body text.
+  static const Color ink = Color(0xFF14211F);
 
-  /// Stone · ढुङ्गा — secondary text.
-  static const Color stone = Color(0xFF6B665C);
+  /// Slate — secondary and hint text.
+  static const Color slate = Color(0xFF55645F);
 
-  // ── Illustration (drawings only, never text) ────────────────────────────
-  static const Color glacierSky = Color(0xFFE7EDE8);
-  static const Color farPeaks = Color(0xFFA9BCC4);
-  static const Color terrace = Color(0xFF86A07F);
-  static const Color orchardFloor = Color(0xFF5E7E57);
-  static const Color ripeApple = Color(0xFFC8283A);
+  /// Soft Pine — secondary buttons, selected chips, segmented controls.
+  static const Color softPine = Color(0xFFE4EFEC);
+
+  // ── Illustration (drawings and placeholders only, never text) ───────────
+  static const Color imagePlaceholder = Color(0xFFDDE8E4);
 
   // ── Status tints (background → text) ────────────────────────────────────
-  static const Color successTint = Color(0xFFE6EFE1); // text: orchardLeaf
-  static const Color errorTint = Color(0xFFFBE9EC); // text: royalApple
-  static const Color warningTint = Color(0xFFFBF0D9); // text: amber
-  static const Color amber = Color(0xFF8A5A0B);
-  static const Color infoTint = Color(0xFFE5EDF3); // text: slateBlue
-  static const Color slateBlue = Color(0xFF3E5E7A);
+  static const Color successTint = Color(0xFFE2F2E8); // text: successText
+  static const Color successText = Color(0xFF14592F);
+  static const Color warningTint = Color(0xFFFDF0D2); // text: warningText
+  static const Color warningText = Color(0xFF714700);
+  static const Color errorTint = Color(0xFFFCE8E6); // text: destructive
+  static const Color neutralTint = Color(0xFFE9EDEC); // text: slate
+  static const Color infoTint = Color(0xFFE5EDF3); // text: infoText
+  static const Color infoText = Color(0xFF2F5572);
 
-  // ── Material role aliases (engagement-app names) ────────────────────────
-  static const Color primary = royalApple;
-  static const Color primaryContainer = wine;
-  static const Color primaryFixed = errorTint;
-  static const Color primaryFixedDim = Color(0xFFE7B3BD);
-  static const Color secondary = mountainPine;
-  static const Color secondaryContainer = orchardLeaf;
-  static const Color tertiary = harvestGold;
-  static const Color tertiaryContainer = Color(0xFFF3DDB0);
-  static const Color brandBright = ripeApple;
+  // ── Material role aliases ───────────────────────────────────────────────
+  static const Color primary = pine;
+  static const Color primaryContainer = deepPine;
+  static const Color primaryFixed = softPine;
+  static const Color primaryFixedDim = Color(0xFFB5D1CA);
+  static const Color secondary = marigold;
+  static const Color secondaryContainer = warningTint;
+  static const Color tertiary = marigold;
+  static const Color tertiaryContainer = warningTint;
+  static const Color brandBright = ridge;
 
-  static const Color destructive = royalApple;
-  static const Color destructiveDark = Color(0xFFFF8A9B);
+  static const Color destructive = Color(0xFFB3261E);
+  static const Color destructiveDark = Color(0xFFFFB4AB);
+  static const Color warning = Color(0xFF8F5A00);
+  static const Color success = Color(0xFF1D7A45);
 
-  static const Color surface = linen;
+  static const Color surface = mist;
   static const Color surfaceLowest = white;
-  static const Color surfaceContainerLow = linen;
-  static const Color surfaceContainerHighest = sandLine;
+  static const Color surfaceContainerLow = mist;
+  static const Color surfaceContainerHighest = neutralTint;
 
   static const Color onSurface = ink;
-  static const Color onSurfaceVariant = stone;
-  static const Color accentText = mountainPine;
+  static const Color onSurfaceVariant = slate;
+  static const Color accentText = pine;
 
-  static const Color border = sandLine;
-  static const Color borderSubtle = sandLine;
-  static const Color input = sandLine;
-  static const Color outline = stone;
-  static const Color outlineVariant = Color(0xFFD9CFBC);
+  static const Color border = fogLine;
+  static const Color borderSubtle = neutralTint;
+  static const Color input = fogLine;
+  static const Color outline = slate;
+  static const Color outlineVariant = Color(0xFFC5D0CC);
 
-  // ── Dark mode (design is light-first; dark is Pine-based) ───────────────
-  static const Color darkBackground = Color(0xFF0F1F18);
-  static const Color darkPage = Color(0xFF132820);
-  static const Color darkCard = mountainPine;
-  static const Color darkMuted = Color(0xFF26473A);
-  static const Color darkBorder = Color(0xFF2F5244);
-  static const Color darkInput = Color(0xFF2F5244);
-  static const Color darkText = linen;
-  static const Color darkTextMuted = wheat;
+  // ── Dark mode (proposed: the mockups are light only) ────────────────────
+  static const Color darkBackground = Color(0xFF0B1614);
+  static const Color darkPage = Color(0xFF0F1D1A);
+  static const Color darkCard = Color(0xFF162824);
+  static const Color darkMuted = Color(0xFF1F3631);
+  static const Color darkBorder = Color(0xFF2C4A43);
+  static const Color darkInput = Color(0xFF2C4A43);
+  static const Color darkText = mist;
+  static const Color darkTextMuted = Color(0xFFAFC2BC);
+  static const Color darkPrimary = Color(0xFF7FCBBB);
 
   static const Color black = Color(0xFF000000);
   static const Color transparent = Colors.transparent;
 
-  static const Color success = orchardLeaf;
-  static const Color shadow = Color(0x141B1B18); // ink @ 8%
+  static const Color shadow = Color(0x1F14211F); // ink @ 12%
 
   static const MaterialColor primarySwatch = MaterialColor(
     _primaryValue,
     <int, Color>{
-      50: Color(0xFFFBE9EC),
-      100: Color(0xFFF5C9D1),
-      200: Color(0xFFE7B3BD),
-      300: Color(0xFFD9707F),
-      400: Color(0xFFC8283A),
+      50: Color(0xFFE4EFEC),
+      100: Color(0xFFC3DBD5),
+      200: Color(0xFF9CC3BA),
+      300: Color(0xFF6FA69B),
+      400: Color(0xFF2F776D),
       500: Color(_primaryValue),
-      600: Color(0xFF8C1830),
-      700: Color(0xFF7E1427),
-      800: Color(0xFF5F0F1D),
-      900: Color(0xFF420A14),
+      600: Color(0xFF0D443E),
+      700: Color(0xFF0A3832),
+      800: Color(0xFF072A26),
+      900: Color(0xFF041B18),
     },
   );
-  static const int _primaryValue = 0xFF9E1B32;
+  static const int _primaryValue = 0xFF0F4C45;
 }
 
-/// Layout tokens from the design (radius 22 · 26 · 32 · pill; touch ≥ 48).
+/// Layout tokens from the SAWARI design system.
 abstract final class AppMetrics {
-  /// PRD: touch targets ≥ 48dp.
   static const double controlHeight = 52;
   static const double minTouch = 48;
-  static const double controlRadius = 999; // pill buttons
-  static const double cardRadius = 22;
-  static const double sheetRadius = 26;
-  static const double heroRadius = 32;
-  static const double screenPadding = 16;
-  static const double fieldGap = 16;
+  static const double chipRadius = 999;
+  static const double inputRadius = 12;
+  static const double controlRadius = 14; // buttons
+  static const double cardRadius = 16;
+  static const double sheetRadius = 24;
+  static const double heroRadius = 24;
+  static const double screenPadding = 20;
+  static const double authPadding = 24;
+  static const double fieldGap = 12;
   static const double bottomBarInset = 96;
 }
