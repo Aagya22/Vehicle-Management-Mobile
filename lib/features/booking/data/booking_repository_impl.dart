@@ -1,5 +1,5 @@
 import 'package:dio/dio.dart';
-import 'package:sawari/features/booking/domain/booking.dart';
+import 'package:sawari/features/booking/domain/booking_repository.dart';
 
 class MockBookingRepository implements BookingRepository {
   final List<Map<String, dynamic>> _rows = [
@@ -72,6 +72,29 @@ class MockBookingRepository implements BookingRepository {
     await Future<void>.delayed(const Duration(milliseconds: 500));
     _find(id)['status'] = 'upcoming';
   }
+
+  @override
+  Future<void> cancel(String id) async => _find(id)['status'] = 'cancelled';
+
+  @override
+  Future<void> handover(
+    String id, {
+    required bool isReturn,
+    required int odometer,
+    required String fuel,
+    required String photo,
+  }) async => _find(id)['status'] = isReturn ? 'completed' : 'active';
+
+  @override
+  Future<void> review(
+    String id,
+    int vehicle,
+    int owner,
+    String comment,
+  ) async {}
+
+  @override
+  Future<void> requestExtension(String id, DateTime until) async {}
 }
 
 /// Assumed endpoints. The server should calculate the real total.
@@ -114,4 +137,38 @@ class ApiBookingRepository implements BookingRepository {
   @override
   Future<void> pay(String id, String method) =>
       _dio.post<void>('/bookings/$id/pay', data: {'method': method});
+
+  @override
+  Future<void> cancel(String id) => _dio.post<void>('/bookings/$id/cancel');
+
+  @override
+  Future<void> requestExtension(String id, DateTime until) => _dio.post<void>(
+    '/bookings/$id/extensions',
+    data: {'until': until.toIso8601String()},
+  );
+
+  @override
+  Future<void> handover(
+    String id, {
+    required bool isReturn,
+    required int odometer,
+    required String fuel,
+    required String photo,
+  }) async {
+    await _dio.post<void>(
+      '/bookings/$id/${isReturn ? 'return' : 'pickup'}',
+      data: FormData.fromMap({
+        'odometer': odometer,
+        'fuel': fuel,
+        'photo': await MultipartFile.fromFile(photo),
+      }),
+    );
+  }
+
+  @override
+  Future<void> review(String id, int vehicle, int owner, String comment) =>
+      _dio.post<void>(
+        '/bookings/$id/review',
+        data: {'vehicle': vehicle, 'owner': owner, 'comment': comment},
+      );
 }

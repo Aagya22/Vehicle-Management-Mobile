@@ -1,20 +1,24 @@
 import 'package:auto_route/auto_route.dart';
 import 'package:flutter/widgets.dart';
-import 'package:sawari/features/booking/domain/booking.dart';
+import 'package:sawari/features/booking/domain/booking_repository.dart';
 import 'package:sawari/features/booking/presentation/screens/booking_form_screen.dart';
 import 'package:sawari/features/booking/presentation/screens/booking_status_screen.dart';
 import 'package:sawari/features/booking/presentation/screens/bookings_screen.dart';
+import 'package:sawari/features/booking/presentation/screens/handover_screen.dart';
 import 'package:sawari/features/booking/presentation/screens/payment_screen.dart';
+import 'package:sawari/features/booking/presentation/screens/review_screen.dart';
+import 'package:sawari/features/notification/presentation/screens/notifications_screen.dart';
 import 'package:sawari/features/onboarding/presentation/screens/splash_screen.dart';
 import 'package:sawari/features/onboarding/presentation/screens/onboarding_screen.dart';
 import 'package:sawari/features/auth/presentation/screens/login_screen.dart';
 import 'package:sawari/features/auth/presentation/screens/register_screen.dart';
+import 'package:sawari/features/settings/presentation/screens/settings_screen.dart';
 import 'package:sawari/features/shell/presentation/screens/main_shell_screen.dart';
 import 'package:sawari/features/vehicle/domain/vehicle.dart';
+import 'package:sawari/features/vehicle/presentation/screens/favorites_screen.dart';
 import 'package:sawari/features/vehicle/presentation/screens/home_screen.dart';
 import 'package:sawari/features/vehicle/presentation/screens/search_screen.dart';
 import 'package:sawari/features/vehicle/presentation/screens/vehicle_details_screen.dart';
-import 'package:sawari/features/vehicle/presentation/screens/favorites_screen.dart';
 import 'package:sawari/features/profile/presentation/screens/profile_screen.dart';
 
 part 'app_router.gr.dart';
@@ -44,5 +48,9 @@ class AppRouter extends RootStackRouter {
     AutoRoute(page: BookingFormRoute.page),
     AutoRoute(page: BookingStatusRoute.page),
     AutoRoute(page: PaymentRoute.page),
+    AutoRoute(page: NotificationsRoute.page),
+    AutoRoute(page: SettingsRoute.page),
+    AutoRoute(page: HandoverRoute.page),
+    AutoRoute(page: ReviewRoute.page),
   ];
 }

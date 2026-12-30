@@ -583,6 +583,246 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Payment failed. Try again.'**
   String get paymentFailed;
+
+  /// No description provided for @cancelAsk.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel this booking?'**
+  String get cancelAsk;
+
+  /// No description provided for @refundNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Refunds depend on the listing’s policy.'**
+  String get refundNote;
+
+  /// No description provided for @cancelBooking.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel booking'**
+  String get cancelBooking;
+
+  /// No description provided for @bookingCancelled.
+  ///
+  /// In en, this message translates to:
+  /// **'Booking cancelled'**
+  String get bookingCancelled;
+
+  /// No description provided for @extend.
+  ///
+  /// In en, this message translates to:
+  /// **'Request extension'**
+  String get extend;
+
+  /// No description provided for @extensionSent.
+  ///
+  /// In en, this message translates to:
+  /// **'Extension requested'**
+  String get extensionSent;
+
+  /// No description provided for @agreement.
+  ///
+  /// In en, this message translates to:
+  /// **'Rental agreement'**
+  String get agreement;
+
+  /// No description provided for @agreementText.
+  ///
+  /// In en, this message translates to:
+  /// **'The final agreement will appear here.'**
+  String get agreementText;
+
+  /// No description provided for @returnGuide.
+  ///
+  /// In en, this message translates to:
+  /// **'Return instructions'**
+  String get returnGuide;
+
+  /// No description provided for @returnText.
+  ///
+  /// In en, this message translates to:
+  /// **'Return on time and photograph the vehicle with the owner.'**
+  String get returnText;
+
+  /// No description provided for @noNotifications.
+  ///
+  /// In en, this message translates to:
+  /// **'No notifications yet.'**
+  String get noNotifications;
+
+  /// No description provided for @noteApproved.
+  ///
+  /// In en, this message translates to:
+  /// **'Your booking was approved'**
+  String get noteApproved;
+
+  /// No description provided for @noteReturn.
+  ///
+  /// In en, this message translates to:
+  /// **'Your rental return is due soon'**
+  String get noteReturn;
+
+  /// No description provided for @language.
+  ///
+  /// In en, this message translates to:
+  /// **'Language'**
+  String get language;
+
+  /// No description provided for @supportText.
+  ///
+  /// In en, this message translates to:
+  /// **'Support contacts will be added.'**
+  String get supportText;
+
+  /// No description provided for @terms.
+  ///
+  /// In en, this message translates to:
+  /// **'Terms and conditions'**
+  String get terms;
+
+  /// No description provided for @privacy.
+  ///
+  /// In en, this message translates to:
+  /// **'Privacy policy'**
+  String get privacy;
+
+  /// No description provided for @legalText.
+  ///
+  /// In en, this message translates to:
+  /// **'Final text to be provided.'**
+  String get legalText;
+
+  /// No description provided for @deleteAccount.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete account'**
+  String get deleteAccount;
+
+  /// No description provided for @deleteAsk.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete your account?'**
+  String get deleteAsk;
+
+  /// No description provided for @deleteNote.
+  ///
+  /// In en, this message translates to:
+  /// **'This cannot be undone.'**
+  String get deleteNote;
+
+  /// No description provided for @checkDocs.
+  ///
+  /// In en, this message translates to:
+  /// **'Licence and ID checked'**
+  String get checkDocs;
+
+  /// No description provided for @checkKeys.
+  ///
+  /// In en, this message translates to:
+  /// **'Keys and vehicle papers handed over'**
+  String get checkKeys;
+
+  /// No description provided for @checkCondition.
+  ///
+  /// In en, this message translates to:
+  /// **'Condition checked with owner'**
+  String get checkCondition;
+
+  /// No description provided for @conditionPhoto.
+  ///
+  /// In en, this message translates to:
+  /// **'Vehicle condition photo'**
+  String get conditionPhoto;
+
+  /// No description provided for @odometer.
+  ///
+  /// In en, this message translates to:
+  /// **'Odometer (km)'**
+  String get odometer;
+
+  /// No description provided for @quarter.
+  ///
+  /// In en, this message translates to:
+  /// **'Quarter'**
+  String get quarter;
+
+  /// No description provided for @half.
+  ///
+  /// In en, this message translates to:
+  /// **'Half'**
+  String get half;
+
+  /// No description provided for @full.
+  ///
+  /// In en, this message translates to:
+  /// **'Full'**
+  String get full;
+
+  /// No description provided for @startPickup.
+  ///
+  /// In en, this message translates to:
+  /// **'Start pickup'**
+  String get startPickup;
+
+  /// No description provided for @startReturn.
+  ///
+  /// In en, this message translates to:
+  /// **'Start return'**
+  String get startReturn;
+
+  /// No description provided for @settlementNote.
+  ///
+  /// In en, this message translates to:
+  /// **'The owner confirms the deposit settlement.'**
+  String get settlementNote;
+
+  /// No description provided for @confirm.
+  ///
+  /// In en, this message translates to:
+  /// **'Confirm'**
+  String get confirm;
+
+  /// No description provided for @rateTrip.
+  ///
+  /// In en, this message translates to:
+  /// **'Rate this trip'**
+  String get rateTrip;
+
+  /// No description provided for @vehicle.
+  ///
+  /// In en, this message translates to:
+  /// **'Vehicle'**
+  String get vehicle;
+
+  /// No description provided for @feedback.
+  ///
+  /// In en, this message translates to:
+  /// **'Feedback (optional)'**
+  String get feedback;
+
+  /// No description provided for @reviewSent.
+  ///
+  /// In en, this message translates to:
+  /// **'Review submitted'**
+  String get reviewSent;
+
+  /// No description provided for @licence.
+  ///
+  /// In en, this message translates to:
+  /// **'Driving licence'**
+  String get licence;
+
+  /// No description provided for @idCard.
+  ///
+  /// In en, this message translates to:
+  /// **'Citizenship or passport'**
+  String get idCard;
+
+  /// No description provided for @save.
+  ///
+  /// In en, this message translates to:
+  /// **'Save'**
+  String get save;
 }
 
 class _AppLocalizationsDelegate

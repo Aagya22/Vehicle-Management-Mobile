@@ -137,6 +137,70 @@ class FavoritesRoute extends PageRouteInfo<void> {
 }
 
 /// generated route for
+/// [HandoverScreen]
+class HandoverRoute extends PageRouteInfo<HandoverRouteArgs> {
+  HandoverRoute({
+    Key? key,
+    required String bookingId,
+    required bool isReturn,
+    List<PageRouteInfo>? children,
+  }) : super(
+         HandoverRoute.name,
+         args: HandoverRouteArgs(
+           key: key,
+           bookingId: bookingId,
+           isReturn: isReturn,
+         ),
+         initialChildren: children,
+       );
+
+  static const String name = 'HandoverRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      final args = data.argsAs<HandoverRouteArgs>();
+      return HandoverScreen(
+        key: args.key,
+        bookingId: args.bookingId,
+        isReturn: args.isReturn,
+      );
+    },
+  );
+}
+
+class HandoverRouteArgs {
+  const HandoverRouteArgs({
+    this.key,
+    required this.bookingId,
+    required this.isReturn,
+  });
+
+  final Key? key;
+
+  final String bookingId;
+
+  final bool isReturn;
+
+  @override
+  String toString() {
+    return 'HandoverRouteArgs{key: $key, bookingId: $bookingId, isReturn: $isReturn}';
+  }
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) return true;
+    if (other is! HandoverRouteArgs) return false;
+    return key == other.key &&
+        bookingId == other.bookingId &&
+        isReturn == other.isReturn;
+  }
+
+  @override
+  int get hashCode => key.hashCode ^ bookingId.hashCode ^ isReturn.hashCode;
+}
+
+/// generated route for
 /// [HomeScreen]
 class HomeRoute extends PageRouteInfo<void> {
   const HomeRoute({List<PageRouteInfo>? children})
@@ -180,6 +244,22 @@ class MainShellRoute extends PageRouteInfo<void> {
     name,
     builder: (data) {
       return const MainShellScreen();
+    },
+  );
+}
+
+/// generated route for
+/// [NotificationsScreen]
+class NotificationsRoute extends PageRouteInfo<void> {
+  const NotificationsRoute({List<PageRouteInfo>? children})
+    : super(NotificationsRoute.name, initialChildren: children);
+
+  static const String name = 'NotificationsRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      return const NotificationsScreen();
     },
   );
 }
@@ -280,6 +360,53 @@ class RegisterRoute extends PageRouteInfo<void> {
 }
 
 /// generated route for
+/// [ReviewScreen]
+class ReviewRoute extends PageRouteInfo<ReviewRouteArgs> {
+  ReviewRoute({
+    Key? key,
+    required String bookingId,
+    List<PageRouteInfo>? children,
+  }) : super(
+         ReviewRoute.name,
+         args: ReviewRouteArgs(key: key, bookingId: bookingId),
+         initialChildren: children,
+       );
+
+  static const String name = 'ReviewRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      final args = data.argsAs<ReviewRouteArgs>();
+      return ReviewScreen(key: args.key, bookingId: args.bookingId);
+    },
+  );
+}
+
+class ReviewRouteArgs {
+  const ReviewRouteArgs({this.key, required this.bookingId});
+
+  final Key? key;
+
+  final String bookingId;
+
+  @override
+  String toString() {
+    return 'ReviewRouteArgs{key: $key, bookingId: $bookingId}';
+  }
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) return true;
+    if (other is! ReviewRouteArgs) return false;
+    return key == other.key && bookingId == other.bookingId;
+  }
+
+  @override
+  int get hashCode => key.hashCode ^ bookingId.hashCode;
+}
+
+/// generated route for
 /// [SearchScreen]
 class SearchRoute extends PageRouteInfo<SearchRouteArgs> {
   SearchRoute({Key? key, String? type, List<PageRouteInfo>? children})
@@ -323,6 +450,22 @@ class SearchRouteArgs {
 
   @override
   int get hashCode => key.hashCode ^ type.hashCode;
+}
+
+/// generated route for
+/// [SettingsScreen]
+class SettingsRoute extends PageRouteInfo<void> {
+  const SettingsRoute({List<PageRouteInfo>? children})
+    : super(SettingsRoute.name, initialChildren: children);
+
+  static const String name = 'SettingsRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      return const SettingsScreen();
+    },
+  );
 }
 
 /// generated route for

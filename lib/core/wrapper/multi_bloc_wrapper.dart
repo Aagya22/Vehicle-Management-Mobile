@@ -1,4 +1,5 @@
 import 'package:sawari/features/auth/data/auth_repository_impl.dart';
+import 'package:sawari/features/settings/presentation/bloc/locale_cubit.dart';
 import 'package:sawari/features/vehicle/presentation/bloc/favorites_cubit.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
@@ -24,6 +25,7 @@ class MultiBlocWrapper extends StatelessWidget {
         create: (c) => LogoutCubit(authRepository: c.read<AuthRepository>()),
       ),
       BlocProvider(create: (_) => FavoritesCubit()),
+      BlocProvider(create: (_) => LocaleCubit()),
     ],
     child: child,
   );

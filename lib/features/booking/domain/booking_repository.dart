@@ -36,4 +36,14 @@ abstract interface class BookingRepository {
     int total,
   );
   Future<void> pay(String id, String method);
+  Future<void> cancel(String id);
+  Future<void> handover(
+    String id, {
+    required bool isReturn,
+    required int odometer,
+    required String fuel,
+    required String photo,
+  });
+  Future<void> review(String id, int vehicle, int owner, String comment);
+  Future<void> requestExtension(String id, DateTime until);
 }

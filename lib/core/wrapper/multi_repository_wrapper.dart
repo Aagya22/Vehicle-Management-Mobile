@@ -1,6 +1,8 @@
 import 'package:sawari/core/api/api_provider.dart';
 import 'package:sawari/features/auth/data/auth_repository_impl.dart';
-import 'package:sawari/features/booking/domain/booking.dart';
+import 'package:sawari/features/booking/domain/booking_repository.dart';
+import 'package:sawari/features/notification/domain/notification_repository.dart';
+import 'package:sawari/features/notification/data/notification_repository_impl.dart';
 import 'package:sawari/features/booking/data/booking_repository_impl.dart';
 import 'package:sawari/features/onboarding/data/onboarding_repository_impl.dart';
 import 'package:sawari/features/profile/data/profile_repository.dart';
@@ -55,6 +57,11 @@ class MultiRepositoryWrapper extends StatelessWidget {
         create: (_) => useMocks
             ? MockProfileRepository()
             : ApiProfileRepository(apiProvider.dio),
+      ),
+      RepositoryProvider<NotificationRepository>(
+        create: (_) => useMocks
+            ? MockNotificationRepository()
+            : ApiNotificationRepository(apiProvider.dio),
       ),
     ],
     child: child,

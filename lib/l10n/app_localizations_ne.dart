@@ -252,4 +252,125 @@ class AppLocalizationsNe extends AppLocalizations {
 
   @override
   String get paymentFailed => 'भुक्तानी असफल भयो। फेरि प्रयास गर्नुहोस्।';
+
+  @override
+  String get cancelAsk => 'यो बुकिङ रद्द गर्ने?';
+
+  @override
+  String get refundNote => 'रकम फिर्ता सूचीको नीतिमा भर पर्छ।';
+
+  @override
+  String get cancelBooking => 'बुकिङ रद्द गर्नुहोस्';
+
+  @override
+  String get bookingCancelled => 'बुकिङ रद्द भयो';
+
+  @override
+  String get extend => 'अवधि थप्न अनुरोध';
+
+  @override
+  String get extensionSent => 'थप अवधिको अनुरोध पठाइयो';
+
+  @override
+  String get agreement => 'भाडा सम्झौता';
+
+  @override
+  String get agreementText => 'अन्तिम सम्झौता यहाँ देखिनेछ।';
+
+  @override
+  String get returnGuide => 'फिर्ता निर्देशन';
+
+  @override
+  String get returnText =>
+      'समयमै फिर्ता गर्नुहोस् र मालिकसँगै सवारीको फोटो खिच्नुहोस्।';
+
+  @override
+  String get noNotifications => 'अहिले कुनै सूचना छैन।';
+
+  @override
+  String get noteApproved => 'तपाईंको बुकिङ स्वीकृत भयो';
+
+  @override
+  String get noteReturn => 'सवारी फिर्ता गर्ने समय नजिकिँदैछ';
+
+  @override
+  String get language => 'भाषा';
+
+  @override
+  String get supportText => 'सहायता सम्पर्क थपिनेछ।';
+
+  @override
+  String get terms => 'नियम तथा सर्तहरू';
+
+  @override
+  String get privacy => 'गोपनीयता नीति';
+
+  @override
+  String get legalText => 'अन्तिम पाठ आउन बाँकी छ।';
+
+  @override
+  String get deleteAccount => 'खाता मेटाउनुहोस्';
+
+  @override
+  String get deleteAsk => 'खाता मेटाउने?';
+
+  @override
+  String get deleteNote => 'यो फिर्ता गर्न सकिँदैन।';
+
+  @override
+  String get checkDocs => 'लाइसेन्स र परिचयपत्र जाँचियो';
+
+  @override
+  String get checkKeys => 'साँचो र सवारी कागजात बुझियो';
+
+  @override
+  String get checkCondition => 'मालिकसँग सवारीको अवस्था जाँचियो';
+
+  @override
+  String get conditionPhoto => 'सवारीको अवस्थाको फोटो';
+
+  @override
+  String get odometer => 'ओडोमिटर (कि.मि.)';
+
+  @override
+  String get quarter => 'चौथाइ';
+
+  @override
+  String get half => 'आधा';
+
+  @override
+  String get full => 'पूरा';
+
+  @override
+  String get startPickup => 'सवारी बुझ्नुहोस्';
+
+  @override
+  String get startReturn => 'सवारी फिर्ता गर्नुहोस्';
+
+  @override
+  String get settlementNote => 'धरौटी हिसाब मालिकले पुष्टि गर्छन्।';
+
+  @override
+  String get confirm => 'पुष्टि गर्नुहोस्';
+
+  @override
+  String get rateTrip => 'यात्रालाई मूल्याङ्कन गर्नुहोस्';
+
+  @override
+  String get vehicle => 'सवारी';
+
+  @override
+  String get feedback => 'प्रतिक्रिया (ऐच्छिक)';
+
+  @override
+  String get reviewSent => 'प्रतिक्रिया पठाइयो';
+
+  @override
+  String get licence => 'सवारी चालक अनुमतिपत्र';
+
+  @override
+  String get idCard => 'नागरिकता वा राहदानी';
+
+  @override
+  String get save => 'सेभ गर्नुहोस्';
 }

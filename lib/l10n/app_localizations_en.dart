@@ -252,4 +252,125 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get paymentFailed => 'Payment failed. Try again.';
+
+  @override
+  String get cancelAsk => 'Cancel this booking?';
+
+  @override
+  String get refundNote => 'Refunds depend on the listing’s policy.';
+
+  @override
+  String get cancelBooking => 'Cancel booking';
+
+  @override
+  String get bookingCancelled => 'Booking cancelled';
+
+  @override
+  String get extend => 'Request extension';
+
+  @override
+  String get extensionSent => 'Extension requested';
+
+  @override
+  String get agreement => 'Rental agreement';
+
+  @override
+  String get agreementText => 'The final agreement will appear here.';
+
+  @override
+  String get returnGuide => 'Return instructions';
+
+  @override
+  String get returnText =>
+      'Return on time and photograph the vehicle with the owner.';
+
+  @override
+  String get noNotifications => 'No notifications yet.';
+
+  @override
+  String get noteApproved => 'Your booking was approved';
+
+  @override
+  String get noteReturn => 'Your rental return is due soon';
+
+  @override
+  String get language => 'Language';
+
+  @override
+  String get supportText => 'Support contacts will be added.';
+
+  @override
+  String get terms => 'Terms and conditions';
+
+  @override
+  String get privacy => 'Privacy policy';
+
+  @override
+  String get legalText => 'Final text to be provided.';
+
+  @override
+  String get deleteAccount => 'Delete account';
+
+  @override
+  String get deleteAsk => 'Delete your account?';
+
+  @override
+  String get deleteNote => 'This cannot be undone.';
+
+  @override
+  String get checkDocs => 'Licence and ID checked';
+
+  @override
+  String get checkKeys => 'Keys and vehicle papers handed over';
+
+  @override
+  String get checkCondition => 'Condition checked with owner';
+
+  @override
+  String get conditionPhoto => 'Vehicle condition photo';
+
+  @override
+  String get odometer => 'Odometer (km)';
+
+  @override
+  String get quarter => 'Quarter';
+
+  @override
+  String get half => 'Half';
+
+  @override
+  String get full => 'Full';
+
+  @override
+  String get startPickup => 'Start pickup';
+
+  @override
+  String get startReturn => 'Start return';
+
+  @override
+  String get settlementNote => 'The owner confirms the deposit settlement.';
+
+  @override
+  String get confirm => 'Confirm';
+
+  @override
+  String get rateTrip => 'Rate this trip';
+
+  @override
+  String get vehicle => 'Vehicle';
+
+  @override
+  String get feedback => 'Feedback (optional)';
+
+  @override
+  String get reviewSent => 'Review submitted';
+
+  @override
+  String get licence => 'Driving licence';
+
+  @override
+  String get idCard => 'Citizenship or passport';
+
+  @override
+  String get save => 'Save';
 }
