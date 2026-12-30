@@ -11,6 +11,22 @@
 part of 'app_router.dart';
 
 /// generated route for
+/// [AddVehicleScreen]
+class AddVehicleRoute extends PageRouteInfo<void> {
+  const AddVehicleRoute({List<PageRouteInfo>? children})
+    : super(AddVehicleRoute.name, initialChildren: children);
+
+  static const String name = 'AddVehicleRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      return const AddVehicleScreen();
+    },
+  );
+}
+
+/// generated route for
 /// [BookingFormScreen]
 class BookingFormRoute extends PageRouteInfo<BookingFormRouteArgs> {
   BookingFormRoute({
@@ -116,6 +132,22 @@ class BookingsRoute extends PageRouteInfo<void> {
     name,
     builder: (data) {
       return const BookingsScreen();
+    },
+  );
+}
+
+/// generated route for
+/// [EarningsScreen]
+class EarningsRoute extends PageRouteInfo<void> {
+  const EarningsRoute({List<PageRouteInfo>? children})
+    : super(EarningsRoute.name, initialChildren: children);
+
+  static const String name = 'EarningsRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      return const EarningsScreen();
     },
   );
 }
@@ -249,6 +281,22 @@ class MainShellRoute extends PageRouteInfo<void> {
 }
 
 /// generated route for
+/// [MyVehiclesScreen]
+class MyVehiclesRoute extends PageRouteInfo<void> {
+  const MyVehiclesRoute({List<PageRouteInfo>? children})
+    : super(MyVehiclesRoute.name, initialChildren: children);
+
+  static const String name = 'MyVehiclesRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      return const MyVehiclesScreen();
+    },
+  );
+}
+
+/// generated route for
 /// [NotificationsScreen]
 class NotificationsRoute extends PageRouteInfo<void> {
   const NotificationsRoute({List<PageRouteInfo>? children})
@@ -276,6 +324,54 @@ class OnboardingRoute extends PageRouteInfo<void> {
     name,
     builder: (data) {
       return const OnboardingScreen();
+    },
+  );
+}
+
+/// generated route for
+/// [OwnerDashboardScreen]
+class OwnerDashboardRoute extends PageRouteInfo<void> {
+  const OwnerDashboardRoute({List<PageRouteInfo>? children})
+    : super(OwnerDashboardRoute.name, initialChildren: children);
+
+  static const String name = 'OwnerDashboardRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      return const OwnerDashboardScreen();
+    },
+  );
+}
+
+/// generated route for
+/// [OwnerRequestsScreen]
+class OwnerRequestsRoute extends PageRouteInfo<void> {
+  const OwnerRequestsRoute({List<PageRouteInfo>? children})
+    : super(OwnerRequestsRoute.name, initialChildren: children);
+
+  static const String name = 'OwnerRequestsRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      return const OwnerRequestsScreen();
+    },
+  );
+}
+
+/// generated route for
+/// [OwnerShellScreen]
+class OwnerShellRoute extends PageRouteInfo<void> {
+  const OwnerShellRoute({List<PageRouteInfo>? children})
+    : super(OwnerShellRoute.name, initialChildren: children);
+
+  static const String name = 'OwnerShellRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      return const OwnerShellScreen();
     },
   );
 }

@@ -1,6 +1,9 @@
-import 'dart:developer' as developer;
+import 'package:talker_flutter/talker_flutter.dart';
+
+final talker = TalkerFlutter.init();
 
 abstract final class Log {
+  static void i(String message) => talker.info(message);
   static void e(Object error, [StackTrace? stack]) =>
-      developer.log('$error', name: 'SAWARI', level: 1000, stackTrace: stack);
+      talker.handle(error, stack);
 }

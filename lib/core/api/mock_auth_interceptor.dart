@@ -26,6 +26,15 @@ class MockAuthInterceptor extends Interceptor {
         data: <String, dynamic>{
           'accessToken': 'mock-access',
           'refreshToken': 'mock-refresh',
+          'user': <String, dynamic>{
+            'id': '1',
+            'fullName': body['fullName'] ?? 'Mock User',
+            'email': body['email'] ?? '',
+            // Mock login: an email containing "owner" signs in as an owner.
+            'role':
+                body['role'] ??
+                ('${body['email']}'.contains('owner') ? 'owner' : 'customer'),
+          },
         },
       ),
     );

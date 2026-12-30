@@ -373,4 +373,61 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get save => 'Save';
+
+  @override
+  String get dashboard => 'Dashboard';
+
+  @override
+  String get myVehicles => 'My Vehicles';
+
+  @override
+  String get earnings => 'Earnings';
+
+  @override
+  String get listed => 'Listed vehicles';
+
+  @override
+  String get noVehicles => 'No vehicles yet. Add your first one.';
+
+  @override
+  String get rejected => 'Rejected';
+
+  @override
+  String get unavailable => 'Unavailable';
+
+  @override
+  String get addVehicle => 'Add vehicle';
+
+  @override
+  String get vehicleName => 'Make and model';
+
+  @override
+  String get vehicleType => 'Vehicle type';
+
+  @override
+  String get year => 'Manufacturing year';
+
+  @override
+  String get registration => 'Registration number';
+
+  @override
+  String get pickupPlace => 'Pickup and drop-off';
+
+  @override
+  String get policies => 'Rental policies';
+
+  @override
+  String get required => 'Required';
+
+  @override
+  String get vehiclePhoto => 'Vehicle photo';
+
+  @override
+  String get bluebook => 'Bluebook';
+
+  @override
+  String get submit => 'Submit for approval';
+
+  @override
+  String get submitted => 'Submitted for approval';
 }

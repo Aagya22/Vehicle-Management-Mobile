@@ -120,7 +120,26 @@
   "reviewSent": "Review submitted",
   "licence": "Driving licence",
   "idCard": "Citizenship or passport",
-  "save": "Save"
+  "save": "Save",
+  "dashboard": "Dashboard",
+  "myVehicles": "My Vehicles",
+  "earnings": "Earnings",
+  "listed": "Listed vehicles",
+  "noVehicles": "No vehicles yet. Add your first one.",
+  "rejected": "Rejected",
+  "unavailable": "Unavailable",
+  "addVehicle": "Add vehicle",
+  "vehicleName": "Make and model",
+  "vehicleType": "Vehicle type",
+  "year": "Manufacturing year",
+  "registration": "Registration number",
+  "pickupPlace": "Pickup and drop-off",
+  "policies": "Rental policies",
+  "required": "Required",
+  "vehiclePhoto": "Vehicle photo",
+  "bluebook": "Bluebook",
+  "submit": "Submit for approval",
+  "submitted": "Submitted for approval"
 
 }
 

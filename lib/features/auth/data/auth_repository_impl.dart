@@ -6,15 +6,18 @@ import 'package:sawari/features/auth/domain/entities.dart';
 
 /// The API paths and response keys are assumptions: match them to your backend.
 class AuthRepository {
+  AuthRepository({required this.apiProvider, required this.secureStorage});
+
   final ApiProvider apiProvider;
   final SecureStorage secureStorage;
-
-  AuthRepository({required this.apiProvider, required this.secureStorage});
 
   static const _access = 'access_token',
       _refresh = 'refresh_token',
       _role = 'role';
   String? _accessToken, _refreshToken;
+  UserRole _userRole = UserRole.customer;
+
+  bool get isOwner => _userRole == UserRole.owner;
 
   String? get accessToken => _accessToken;
   bool get isAuthenticated => _refreshToken != null;
@@ -24,10 +27,14 @@ class AuthRepository {
     try {
       _accessToken = await secureStorage.read(_access);
       _refreshToken = await secureStorage.read(_refresh);
+      _userRole = _parseRole(await secureStorage.read(_role));
     } catch (e, s) {
       Log.e(e, s);
     }
   }
+
+  static UserRole _parseRole(Object? name) =>
+      UserRole.values.asNameMap()[name] ?? UserRole.customer;
 
   Future<User?> login({required String email, required String password}) =>
       _authenticate('/auth/login', {
@@ -40,14 +47,13 @@ class AuthRepository {
     required String email,
     required String password,
     required UserRole role,
-  }) async {
-    final user = await _authenticate('/auth/register', {
+  }) {
+    return _authenticate('/auth/register', {
+      'role': role.name,
       'fullName': fullName.trim(),
       'email': email.trim().toLowerCase(),
       'password': password,
     });
-    await secureStorage.write(_role, role.name);
-    return user;
   }
 
   Future<User?> _authenticate(String path, Map<String, dynamic> body) async {
@@ -58,6 +64,8 @@ class AuthRepository {
       );
       await _save(res.data!);
       final user = res.data!['user'] as Map<String, dynamic>?;
+      _userRole = _parseRole(user?['role'] ?? body['role']);
+      await secureStorage.write(_role, _userRole.name);
       return user == null ? null : User.fromJson(user);
     } on DioException catch (e) {
       throw AuthFailure(switch (e.response?.statusCode) {
@@ -114,6 +122,7 @@ class AuthRepository {
 
   Future<void> clearAuthSession() async {
     _accessToken = _refreshToken = null;
+    _userRole = UserRole.customer;
     for (final key in [_access, _refresh, _role]) {
       await secureStorage.delete(key);
     }

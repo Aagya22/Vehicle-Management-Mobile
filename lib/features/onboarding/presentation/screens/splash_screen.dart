@@ -1,3 +1,4 @@
+import 'package:sawari/core/navigation/home_route.dart';
 import 'package:auto_route/auto_route.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
@@ -25,7 +26,7 @@ class SplashScreen extends StatelessWidget {
         listener: (context, to) => context.router.replaceAll([
           switch (to) {
             SplashDestination.onboarding => const OnboardingRoute(),
-            SplashDestination.home => const HomeRoute(),
+            SplashDestination.home => homeRoute(context.read<AuthRepository>()),
             _ => const LoginRoute(),
           },
         ]),

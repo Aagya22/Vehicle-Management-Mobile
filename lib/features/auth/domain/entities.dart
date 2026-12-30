@@ -1,22 +1,3 @@
-/// /// Mirrors the backend `users` table, without server-only fields.
-/// class User {
-///   const User({required this.id, required this.fullName, required this.email});
-///   final String id;
-///   final String fullName;
-///   final String email;
-/// }
-///
-/// /// The raw refresh token stays on the device; the server stores only its hash.
-/// class AuthSession {
-///   const AuthSession({required this.accessToken, required this.refreshToken, this.user});
-///   final String accessToken;
-///   final String refreshToken;
-///   final User? user;
-/// }
-///
-/// /// Not sent to the API yet: the backend User entity has no role column.
-/// enum UserRole { customer, user }
-
 /// Mirrors the backend `users` table, without server-only fields.
 class User {
   const User({required this.id, required this.fullName, required this.email});
@@ -32,8 +13,8 @@ class User {
   final String email;
 }
 
-/// Kept on the device only: the backend User entity has no role column.
-enum UserRole { customer, user }
+/// Chosen at registration only. The backend needs a `role` column for this.
+enum UserRole { customer, owner }
 
 enum AuthFailureType { invalidCredentials, emailTaken, network, unknown }
 

@@ -1,7 +1,7 @@
+import 'package:sawari/core/navigation/home_route.dart';
 import 'package:auto_route/auto_route.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:sawari/core/navigation/app_router.dart';
 import 'package:sawari/core/theme/app_colors.dart';
 import 'package:sawari/features/auth/data/auth_repository_impl.dart';
 import 'package:sawari/features/auth/domain/entities.dart';
@@ -39,7 +39,10 @@ class _RegisterScreenState extends State<RegisterScreen> {
           AuthFormCubit(authRepository: context.read<AuthRepository>()),
       child: BlocListener<AuthFormCubit, AuthFormState>(
         listener: (context, s) {
-          if (s.success) context.router.replaceAll([const HomeRoute()]);
+          if (s.success)
+            context.router.replaceAll([
+              homeRoute(context.read<AuthRepository>()),
+            ]);
         },
         child: Scaffold(
           appBar: AppBar(),
@@ -87,7 +90,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
                             label: Text(t.roleCustomer),
                           ),
                           ButtonSegment(
-                            value: UserRole.user,
+                            value: UserRole.owner,
                             label: Text(t.roleUser),
                           ),
                         ],

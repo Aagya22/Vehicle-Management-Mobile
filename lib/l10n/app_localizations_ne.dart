@@ -373,4 +373,61 @@ class AppLocalizationsNe extends AppLocalizations {
 
   @override
   String get save => 'सेभ गर्नुहोस्';
+
+  @override
+  String get dashboard => 'ड्यासबोर्ड';
+
+  @override
+  String get myVehicles => 'मेरा सवारी';
+
+  @override
+  String get earnings => 'आम्दानी';
+
+  @override
+  String get listed => 'सूचीकृत सवारी';
+
+  @override
+  String get noVehicles => 'अहिले कुनै सवारी छैन। पहिलो सवारी थप्नुहोस्।';
+
+  @override
+  String get rejected => 'अस्वीकृत';
+
+  @override
+  String get unavailable => 'अनुपलब्ध';
+
+  @override
+  String get addVehicle => 'सवारी थप्नुहोस्';
+
+  @override
+  String get vehicleName => 'कम्पनी र मोडेल';
+
+  @override
+  String get vehicleType => 'सवारीको प्रकार';
+
+  @override
+  String get year => 'उत्पादन वर्ष';
+
+  @override
+  String get registration => 'दर्ता नम्बर';
+
+  @override
+  String get pickupPlace => 'बुझ्ने र फिर्ता गर्ने स्थान';
+
+  @override
+  String get policies => 'भाडाका नीति';
+
+  @override
+  String get required => 'आवश्यक';
+
+  @override
+  String get vehiclePhoto => 'सवारीको फोटो';
+
+  @override
+  String get bluebook => 'ब्लुबुक';
+
+  @override
+  String get submit => 'स्वीकृतिका लागि पठाउनुहोस्';
+
+  @override
+  String get submitted => 'स्वीकृतिका लागि पठाइयो';
 }

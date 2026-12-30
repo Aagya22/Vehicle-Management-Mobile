@@ -823,6 +823,120 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Save'**
   String get save;
+
+  /// No description provided for @dashboard.
+  ///
+  /// In en, this message translates to:
+  /// **'Dashboard'**
+  String get dashboard;
+
+  /// No description provided for @myVehicles.
+  ///
+  /// In en, this message translates to:
+  /// **'My Vehicles'**
+  String get myVehicles;
+
+  /// No description provided for @earnings.
+  ///
+  /// In en, this message translates to:
+  /// **'Earnings'**
+  String get earnings;
+
+  /// No description provided for @listed.
+  ///
+  /// In en, this message translates to:
+  /// **'Listed vehicles'**
+  String get listed;
+
+  /// No description provided for @noVehicles.
+  ///
+  /// In en, this message translates to:
+  /// **'No vehicles yet. Add your first one.'**
+  String get noVehicles;
+
+  /// No description provided for @rejected.
+  ///
+  /// In en, this message translates to:
+  /// **'Rejected'**
+  String get rejected;
+
+  /// No description provided for @unavailable.
+  ///
+  /// In en, this message translates to:
+  /// **'Unavailable'**
+  String get unavailable;
+
+  /// No description provided for @addVehicle.
+  ///
+  /// In en, this message translates to:
+  /// **'Add vehicle'**
+  String get addVehicle;
+
+  /// No description provided for @vehicleName.
+  ///
+  /// In en, this message translates to:
+  /// **'Make and model'**
+  String get vehicleName;
+
+  /// No description provided for @vehicleType.
+  ///
+  /// In en, this message translates to:
+  /// **'Vehicle type'**
+  String get vehicleType;
+
+  /// No description provided for @year.
+  ///
+  /// In en, this message translates to:
+  /// **'Manufacturing year'**
+  String get year;
+
+  /// No description provided for @registration.
+  ///
+  /// In en, this message translates to:
+  /// **'Registration number'**
+  String get registration;
+
+  /// No description provided for @pickupPlace.
+  ///
+  /// In en, this message translates to:
+  /// **'Pickup and drop-off'**
+  String get pickupPlace;
+
+  /// No description provided for @policies.
+  ///
+  /// In en, this message translates to:
+  /// **'Rental policies'**
+  String get policies;
+
+  /// No description provided for @required.
+  ///
+  /// In en, this message translates to:
+  /// **'Required'**
+  String get required;
+
+  /// No description provided for @vehiclePhoto.
+  ///
+  /// In en, this message translates to:
+  /// **'Vehicle photo'**
+  String get vehiclePhoto;
+
+  /// No description provided for @bluebook.
+  ///
+  /// In en, this message translates to:
+  /// **'Bluebook'**
+  String get bluebook;
+
+  /// No description provided for @submit.
+  ///
+  /// In en, this message translates to:
+  /// **'Submit for approval'**
+  String get submit;
+
+  /// No description provided for @submitted.
+  ///
+  /// In en, this message translates to:
+  /// **'Submitted for approval'**
+  String get submitted;
 }
 
 class _AppLocalizationsDelegate

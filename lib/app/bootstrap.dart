@@ -1,8 +1,12 @@
+import 'dart:ui';
+
 import 'package:sawari/core/api/api_provider.dart';
 import 'package:sawari/core/theme/app_theme.dart';
 import 'package:sawari/core/utils/toast_message_util.dart';
 import 'package:sawari/features/auth/data/auth_repository_impl.dart';
 import 'package:sawari/features/auth/services/auth_session_sync.dart';
+import 'package:talker_bloc_logger/talker_bloc_logger.dart';
+import 'package:sawari/core/utils/log.dart';
 import 'package:sawari/features/settings/presentation/bloc/locale_cubit.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
@@ -21,6 +25,16 @@ import 'package:sawari/l10n/app_localizations.dart';
 
 Future<void> bootstrap(Environment environment) async {
   WidgetsFlutterBinding.ensureInitialized();
+  FlutterError.onError = (details) =>
+      talker.handle(details.exception, details.stack);
+  PlatformDispatcher.instance.onError = (error, stack) {
+    talker.handle(error, stack);
+    return true;
+  };
+  Bloc.observer = TalkerBlocObserver(
+    talker: talker,
+    settings: const TalkerBlocLoggerSettings(printStateFullData: false),
+  );
   await SystemUiConfig.configure();
   await SystemChrome.setPreferredOrientations([DeviceOrientation.portraitUp]);
 

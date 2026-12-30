@@ -1,3 +1,4 @@
+import 'package:sawari/core/navigation/home_route.dart';
 import 'package:auto_route/auto_route.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
@@ -36,7 +37,10 @@ class _LoginScreenState extends State<LoginScreen> {
           AuthFormCubit(authRepository: context.read<AuthRepository>()),
       child: BlocListener<AuthFormCubit, AuthFormState>(
         listener: (context, s) {
-          if (s.success) context.router.replaceAll([const HomeRoute()]);
+          if (s.success)
+            context.router.replaceAll([
+              homeRoute(context.read<AuthRepository>()),
+            ]);
         },
         child: Scaffold(
           body: SafeArea(

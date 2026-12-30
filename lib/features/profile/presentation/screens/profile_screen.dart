@@ -14,10 +14,6 @@ import 'package:sawari/features/auth/presentation/bloc/logout_cubit.dart';
 class ProfileScreen extends StatelessWidget {
   const ProfileScreen({super.key});
 
-  void _soon(BuildContext context) =>
-      ScaffoldMessenger.of(context)
-          .showSnackBar(SnackBar(content: Text(context.l10n.soon)));
-
   Future<void> _edit(BuildContext context, User user) async {
     final t = context.l10n;
     final repo = context.read<ProfileRepository>();
@@ -83,14 +79,6 @@ class ProfileScreen extends StatelessWidget {
         body: ListView(
           padding: const EdgeInsets.all(AppMetrics.screenPadding),
           children: [
-            SegmentedButton<bool>(
-              segments: [
-                ButtonSegment(value: false, label: Text(context.l10n.customer)),
-                ButtonSegment(value: true, label: Text(context.l10n.owner)),
-              ],
-              selected: const {false},
-              onSelectionChanged: (_) => _soon(context),
-            ),
             BlocBuilder<LoadCubit<User>, Load<User>>(
               builder: (context, s) => Card(
                 child: ListTile(

@@ -7,19 +7,23 @@ class AppBottomNav extends StatelessWidget {
     super.key,
     required this.index,
     required this.onSelected,
+    this.items,
   });
+  final List<(String, IconData)>? items;
   final int index;
   final ValueChanged<int> onSelected;
 
   @override
   Widget build(BuildContext context) {
-    final items = [
-      (context.l10n.navHome, Icons.home_outlined),
-      (context.l10n.navExplore, Icons.search),
-      (context.l10n.navBookings, Icons.calendar_today_outlined),
-      (context.l10n.navFavorites, Icons.favorite_border),
-      (context.l10n.navProfile, Icons.person_outline),
-    ];
+    final items =
+        this.items ??
+        [
+          (context.l10n.navHome, Icons.home_outlined),
+          (context.l10n.navExplore, Icons.search),
+          (context.l10n.navBookings, Icons.calendar_today_outlined),
+          (context.l10n.navFavorites, Icons.favorite_border),
+          (context.l10n.navProfile, Icons.person_outline),
+        ];
     return DecoratedBox(
       decoration: const BoxDecoration(
         border: Border(top: BorderSide(color: AppColors.border)),

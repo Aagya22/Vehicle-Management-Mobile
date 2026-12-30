@@ -12,6 +12,12 @@ import 'package:sawari/features/onboarding/presentation/screens/splash_screen.da
 import 'package:sawari/features/onboarding/presentation/screens/onboarding_screen.dart';
 import 'package:sawari/features/auth/presentation/screens/login_screen.dart';
 import 'package:sawari/features/auth/presentation/screens/register_screen.dart';
+import 'package:sawari/features/owner/presentation/screens/add_vehicle_screen.dart';
+import 'package:sawari/features/owner/presentation/screens/earnings_screen.dart';
+import 'package:sawari/features/owner/presentation/screens/my_vehicles_screen.dart';
+import 'package:sawari/features/owner/presentation/screens/owner_dashboard_screen.dart';
+import 'package:sawari/features/owner/presentation/screens/owner_requests_screen.dart';
+import 'package:sawari/features/owner/presentation/screens/owner_shell_screen.dart';
 import 'package:sawari/features/settings/presentation/screens/settings_screen.dart';
 import 'package:sawari/features/shell/presentation/screens/main_shell_screen.dart';
 import 'package:sawari/features/vehicle/domain/vehicle.dart';
@@ -34,6 +40,17 @@ class AppRouter extends RootStackRouter {
     AutoRoute(page: OnboardingRoute.page),
     AutoRoute(page: LoginRoute.page),
     AutoRoute(page: RegisterRoute.page),
+    AutoRoute(
+      page: OwnerShellRoute.page,
+      children: [
+        AutoRoute(page: OwnerDashboardRoute.page, initial: true),
+        AutoRoute(page: MyVehiclesRoute.page),
+        AutoRoute(page: OwnerRequestsRoute.page),
+        AutoRoute(page: EarningsRoute.page),
+        AutoRoute(page: ProfileRoute.page),
+      ],
+    ),
+    AutoRoute(page: AddVehicleRoute.page),
     AutoRoute(
       page: MainShellRoute.page,
       children: [
