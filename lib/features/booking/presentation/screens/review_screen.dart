@@ -1,10 +1,11 @@
+import 'package:sawari/core/utils/toast_message_util.dart';
+import 'package:sawari/features/auth/presentation/widgets/auth_widgets.dart';
+import 'package:sawari/features/booking/domain/booking_repository.dart';
+import 'package:sawari/features/settings/presentation/widget/language_button.dart';
 import 'package:auto_route/auto_route.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:sawari/core/theme/app_colors.dart';
-import 'package:sawari/core/utils/toast_message_util.dart';
-import 'package:sawari/features/auth/presentation/widgets/auth_widgets.dart';
-import 'package:sawari/features/booking/domain/booking_repository.dart';
 import 'package:sawari/features/booking/presentation/bloc/action_cubit.dart';
 
 @RoutePage()
@@ -58,7 +59,10 @@ class _ReviewScreenState extends State<ReviewScreen> {
           context.router.maybePop();
         },
         builder: (context, s) => Scaffold(
-          appBar: AppBar(title: Text(t.rateTrip)),
+          appBar: AppBar(
+            actions: const [LanguageButton()],
+            title: Text(t.rateTrip),
+          ),
           body: ListView(
             padding: const EdgeInsets.all(AppMetrics.screenPadding),
             children: [

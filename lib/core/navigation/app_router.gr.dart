@@ -329,6 +329,53 @@ class OnboardingRoute extends PageRouteInfo<void> {
 }
 
 /// generated route for
+/// [OwnerBookingScreen]
+class OwnerBookingRoute extends PageRouteInfo<OwnerBookingRouteArgs> {
+  OwnerBookingRoute({
+    Key? key,
+    required String id,
+    List<PageRouteInfo>? children,
+  }) : super(
+         OwnerBookingRoute.name,
+         args: OwnerBookingRouteArgs(key: key, id: id),
+         initialChildren: children,
+       );
+
+  static const String name = 'OwnerBookingRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      final args = data.argsAs<OwnerBookingRouteArgs>();
+      return OwnerBookingScreen(key: args.key, id: args.id);
+    },
+  );
+}
+
+class OwnerBookingRouteArgs {
+  const OwnerBookingRouteArgs({this.key, required this.id});
+
+  final Key? key;
+
+  final String id;
+
+  @override
+  String toString() {
+    return 'OwnerBookingRouteArgs{key: $key, id: $id}';
+  }
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) return true;
+    if (other is! OwnerBookingRouteArgs) return false;
+    return key == other.key && id == other.id;
+  }
+
+  @override
+  int get hashCode => key.hashCode ^ id.hashCode;
+}
+
+/// generated route for
 /// [OwnerDashboardScreen]
 class OwnerDashboardRoute extends PageRouteInfo<void> {
   const OwnerDashboardRoute({List<PageRouteInfo>? children})

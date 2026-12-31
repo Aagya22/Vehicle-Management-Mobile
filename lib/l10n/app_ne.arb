@@ -139,7 +139,19 @@
   "vehiclePhoto": "सवारीको फोटो",
   "bluebook": "ब्लुबुक",
   "submit": "स्वीकृतिका लागि पठाउनुहोस्",
-  "submitted": "स्वीकृतिका लागि पठाइयो"
+  "submitted": "स्वीकृतिका लागि पठाइयो",
+  "requests": "अनुरोध",
+  "accept": "स्वीकार",
+  "reject": "अस्वीकार",
+  "acceptAsk": "यो अनुरोध स्वीकार गर्ने?",
+  "rejectAsk": "यो अनुरोध अस्वीकार गर्ने?",
+  "recordHandover": "सवारी बुझाएको दर्ता",
+  "recordReturn": "फिर्ता दर्ता",
+  "totalEarnings": "कुल आम्दानी",
+  "pendingPayments": "बाँकी भुक्तानी",
+  "completedRentals": "सम्पन्न भाडा",
+  "payout": "भुक्तानी लिने तरिका",
+  "notAdded": "थपिएको छैन"
 
 }
 

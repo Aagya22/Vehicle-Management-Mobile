@@ -1,10 +1,11 @@
+import 'package:sawari/features/auth/presentation/widgets/auth_widgets.dart';
+import 'package:sawari/features/onboarding/data/onboarding_repository_impl.dart';
+import 'package:sawari/features/settings/presentation/widget/language_button.dart';
 import 'package:auto_route/auto_route.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:sawari/core/navigation/app_router.dart';
 import 'package:sawari/core/theme/app_colors.dart';
-import 'package:sawari/features/auth/presentation/widgets/auth_widgets.dart';
-import 'package:sawari/features/onboarding/data/onboarding_repository_impl.dart';
 
 @RoutePage()
 class OnboardingScreen extends StatefulWidget {
@@ -46,7 +47,13 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
             children: [
               Align(
                 alignment: Alignment.centerRight,
-                child: TextButton(onPressed: _finish, child: Text(t.skip)),
+                child: Row(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    TextButton(onPressed: _finish, child: Text(t.skip)),
+                    const LanguageButton(),
+                  ],
+                ),
               ),
               Expanded(
                 child: PageView(

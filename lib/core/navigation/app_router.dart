@@ -15,6 +15,7 @@ import 'package:sawari/features/auth/presentation/screens/register_screen.dart';
 import 'package:sawari/features/owner/presentation/screens/add_vehicle_screen.dart';
 import 'package:sawari/features/owner/presentation/screens/earnings_screen.dart';
 import 'package:sawari/features/owner/presentation/screens/my_vehicles_screen.dart';
+import 'package:sawari/features/owner/presentation/screens/owner_booking_screen.dart';
 import 'package:sawari/features/owner/presentation/screens/owner_dashboard_screen.dart';
 import 'package:sawari/features/owner/presentation/screens/owner_requests_screen.dart';
 import 'package:sawari/features/owner/presentation/screens/owner_shell_screen.dart';
@@ -51,6 +52,7 @@ class AppRouter extends RootStackRouter {
       ],
     ),
     AutoRoute(page: AddVehicleRoute.page),
+    AutoRoute(page: OwnerBookingRoute.page),
     AutoRoute(
       page: MainShellRoute.page,
       children: [

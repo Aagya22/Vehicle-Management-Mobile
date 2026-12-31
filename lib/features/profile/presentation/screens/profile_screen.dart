@@ -1,11 +1,12 @@
+import 'package:sawari/core/utils/toast_message_util.dart';
+import 'package:sawari/features/auth/domain/entities.dart';
+import 'package:sawari/features/auth/presentation/widgets/auth_widgets.dart';
+import 'package:sawari/features/settings/presentation/widget/language_button.dart';
 import 'package:auto_route/auto_route.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:sawari/core/navigation/app_router.dart';
 import 'package:sawari/core/theme/app_colors.dart';
-import 'package:sawari/core/utils/toast_message_util.dart';
-import 'package:sawari/features/auth/domain/entities.dart';
-import 'package:sawari/features/auth/presentation/widgets/auth_widgets.dart';
 import 'package:sawari/features/profile/data/profile_repository.dart';
 import 'package:sawari/features/vehicle/presentation/bloc/vehicle_cubits.dart';
 import 'package:sawari/features/auth/presentation/bloc/logout_cubit.dart';
@@ -75,7 +76,10 @@ class ProfileScreen extends StatelessWidget {
           context.router.root.replaceAll([const LoginRoute()]);
       },
       child: Scaffold(
-        appBar: AppBar(title: Text(context.l10n.navProfile)),
+        appBar: AppBar(
+          actions: const [LanguageButton()],
+          title: Text(context.l10n.navProfile),
+        ),
         body: ListView(
           padding: const EdgeInsets.all(AppMetrics.screenPadding),
           children: [

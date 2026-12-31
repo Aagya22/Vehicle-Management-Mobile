@@ -430,4 +430,40 @@ class AppLocalizationsNe extends AppLocalizations {
 
   @override
   String get submitted => 'स्वीकृतिका लागि पठाइयो';
+
+  @override
+  String get requests => 'अनुरोध';
+
+  @override
+  String get accept => 'स्वीकार';
+
+  @override
+  String get reject => 'अस्वीकार';
+
+  @override
+  String get acceptAsk => 'यो अनुरोध स्वीकार गर्ने?';
+
+  @override
+  String get rejectAsk => 'यो अनुरोध अस्वीकार गर्ने?';
+
+  @override
+  String get recordHandover => 'सवारी बुझाएको दर्ता';
+
+  @override
+  String get recordReturn => 'फिर्ता दर्ता';
+
+  @override
+  String get totalEarnings => 'कुल आम्दानी';
+
+  @override
+  String get pendingPayments => 'बाँकी भुक्तानी';
+
+  @override
+  String get completedRentals => 'सम्पन्न भाडा';
+
+  @override
+  String get payout => 'भुक्तानी लिने तरिका';
+
+  @override
+  String get notAdded => 'थपिएको छैन';
 }

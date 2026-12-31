@@ -139,7 +139,19 @@
   "vehiclePhoto": "Vehicle photo",
   "bluebook": "Bluebook",
   "submit": "Submit for approval",
-  "submitted": "Submitted for approval"
+  "submitted": "Submitted for approval",
+  "requests": "Requests",
+  "accept": "Accept",
+  "reject": "Reject",
+  "acceptAsk": "Accept this request?",
+  "rejectAsk": "Reject this request?",
+  "recordHandover": "Record handover",
+  "recordReturn": "Record return",
+  "totalEarnings": "Total earnings",
+  "pendingPayments": "Pending payments",
+  "completedRentals": "Completed rentals",
+  "payout": "Payout method",
+  "notAdded": "Not added"
 
 }
 

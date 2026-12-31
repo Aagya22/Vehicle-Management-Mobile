@@ -1,12 +1,12 @@
+import 'package:sawari/features/auth/presentation/widgets/auth_widgets.dart';
+import 'package:sawari/features/booking/domain/booking_repository.dart';
+import 'package:sawari/features/settings/presentation/widget/language_button.dart';
 import 'package:auto_route/auto_route.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:sawari/core/theme/app_colors.dart';
-import 'package:sawari/features/booking/domain/booking_repository.dart';
 import 'package:sawari/features/vehicle/presentation/bloc/vehicle_cubits.dart';
 import 'package:sawari/features/booking/presentation/widget/booking_card.dart';
-
-import '../../../auth/presentation/widgets/auth_widgets.dart';
 
 @RoutePage()
 class BookingsScreen extends StatelessWidget {
@@ -20,6 +20,7 @@ class BookingsScreen extends StatelessWidget {
       length: 4,
       child: Scaffold(
         appBar: AppBar(
+          actions: const [LanguageButton()],
           title: const Text('My bookings'),
           bottom: TabBar(
             isScrollable: true,

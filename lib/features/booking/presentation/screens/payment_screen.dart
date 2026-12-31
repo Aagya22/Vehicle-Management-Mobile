@@ -1,11 +1,12 @@
+import 'package:sawari/core/utils/toast_message_util.dart';
+import 'package:sawari/features/auth/presentation/widgets/auth_widgets.dart';
+import 'package:sawari/features/booking/domain/booking_repository.dart';
+import 'package:sawari/features/settings/presentation/widget/language_button.dart';
 import 'package:auto_route/auto_route.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:sawari/core/navigation/app_router.dart';
 import 'package:sawari/core/theme/app_colors.dart';
-import 'package:sawari/core/utils/toast_message_util.dart';
-import 'package:sawari/features/auth/presentation/widgets/auth_widgets.dart';
-import 'package:sawari/features/booking/domain/booking_repository.dart';
 import 'package:sawari/features/vehicle/domain/vehicle.dart';
 import 'package:sawari/features/booking/presentation/bloc/action_cubit.dart';
 
@@ -36,7 +37,10 @@ class _PaymentScreenState extends State<PaymentScreen> {
           ]);
         },
         builder: (context, s) => Scaffold(
-          appBar: AppBar(title: Text(t.payment)),
+          appBar: AppBar(
+            actions: const [LanguageButton()],
+            title: Text(t.payment),
+          ),
           body: ListView(
             padding: const EdgeInsets.all(AppMetrics.screenPadding),
             children: [

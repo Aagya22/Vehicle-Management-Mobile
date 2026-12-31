@@ -937,6 +937,78 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Submitted for approval'**
   String get submitted;
+
+  /// No description provided for @requests.
+  ///
+  /// In en, this message translates to:
+  /// **'Requests'**
+  String get requests;
+
+  /// No description provided for @accept.
+  ///
+  /// In en, this message translates to:
+  /// **'Accept'**
+  String get accept;
+
+  /// No description provided for @reject.
+  ///
+  /// In en, this message translates to:
+  /// **'Reject'**
+  String get reject;
+
+  /// No description provided for @acceptAsk.
+  ///
+  /// In en, this message translates to:
+  /// **'Accept this request?'**
+  String get acceptAsk;
+
+  /// No description provided for @rejectAsk.
+  ///
+  /// In en, this message translates to:
+  /// **'Reject this request?'**
+  String get rejectAsk;
+
+  /// No description provided for @recordHandover.
+  ///
+  /// In en, this message translates to:
+  /// **'Record handover'**
+  String get recordHandover;
+
+  /// No description provided for @recordReturn.
+  ///
+  /// In en, this message translates to:
+  /// **'Record return'**
+  String get recordReturn;
+
+  /// No description provided for @totalEarnings.
+  ///
+  /// In en, this message translates to:
+  /// **'Total earnings'**
+  String get totalEarnings;
+
+  /// No description provided for @pendingPayments.
+  ///
+  /// In en, this message translates to:
+  /// **'Pending payments'**
+  String get pendingPayments;
+
+  /// No description provided for @completedRentals.
+  ///
+  /// In en, this message translates to:
+  /// **'Completed rentals'**
+  String get completedRentals;
+
+  /// No description provided for @payout.
+  ///
+  /// In en, this message translates to:
+  /// **'Payout method'**
+  String get payout;
+
+  /// No description provided for @notAdded.
+  ///
+  /// In en, this message translates to:
+  /// **'Not added'**
+  String get notAdded;
 }
 
 class _AppLocalizationsDelegate

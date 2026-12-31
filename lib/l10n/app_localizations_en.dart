@@ -430,4 +430,40 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get submitted => 'Submitted for approval';
+
+  @override
+  String get requests => 'Requests';
+
+  @override
+  String get accept => 'Accept';
+
+  @override
+  String get reject => 'Reject';
+
+  @override
+  String get acceptAsk => 'Accept this request?';
+
+  @override
+  String get rejectAsk => 'Reject this request?';
+
+  @override
+  String get recordHandover => 'Record handover';
+
+  @override
+  String get recordReturn => 'Record return';
+
+  @override
+  String get totalEarnings => 'Total earnings';
+
+  @override
+  String get pendingPayments => 'Pending payments';
+
+  @override
+  String get completedRentals => 'Completed rentals';
+
+  @override
+  String get payout => 'Payout method';
+
+  @override
+  String get notAdded => 'Not added';
 }

@@ -1,8 +1,9 @@
+import 'package:sawari/features/auth/presentation/widgets/auth_widgets.dart';
+import 'package:sawari/features/settings/presentation/widget/language_button.dart';
 import 'package:auto_route/auto_route.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:sawari/core/theme/app_colors.dart';
-import 'package:sawari/features/auth/presentation/widgets/auth_widgets.dart';
 import 'package:sawari/features/vehicle/domain/vehicle.dart';
 import 'package:sawari/features/vehicle/domain/vehicle_repository.dart';
 import 'package:sawari/features/vehicle/presentation/bloc/vehicle_cubits.dart';
@@ -19,7 +20,10 @@ class FavoritesScreen extends StatelessWidget {
       () => c.read<VehicleRepository>().search(const VehicleFilter()),
     ),
     child: Scaffold(
-      appBar: AppBar(title: Text(context.l10n.saved)),
+      appBar: AppBar(
+        actions: const [LanguageButton()],
+        title: Text(context.l10n.saved),
+      ),
       body: Builder(
         builder: (context) {
           final ids = context.watch<FavoritesCubit>().state;

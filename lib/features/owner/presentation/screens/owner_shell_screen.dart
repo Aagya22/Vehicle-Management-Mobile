@@ -29,7 +29,7 @@ class OwnerShellScreen extends StatelessWidget {
             items: [
               (t.dashboard, Icons.dashboard_outlined),
               (t.myVehicles, Icons.directions_car_outlined),
-              (t.navBookings, Icons.calendar_today_outlined),
+              (t.requests, Icons.calendar_today_outlined),
               (t.earnings, Icons.bar_chart),
               (t.navProfile, Icons.person_outline),
             ],

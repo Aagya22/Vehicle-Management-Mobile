@@ -1,10 +1,13 @@
+import 'package:sawari/features/auth/presentation/widgets/auth_widgets.dart';
+import 'package:sawari/features/booking/domain/booking_repository.dart';
+import 'package:sawari/features/settings/presentation/widget/language_button.dart';
+import 'package:sawari/features/profile/data/profile_repository.dart';
+import 'package:sawari/features/booking/presentation/widget/photo_field.dart';
 import 'package:auto_route/auto_route.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:sawari/core/navigation/app_router.dart';
 import 'package:sawari/core/theme/app_colors.dart';
-import 'package:sawari/features/auth/presentation/widgets/auth_widgets.dart';
-import 'package:sawari/features/booking/domain/booking_repository.dart';
 import 'package:sawari/features/vehicle/domain/vehicle.dart';
 import 'package:sawari/features/booking/presentation/bloc/action_cubit.dart';
 
@@ -20,6 +23,7 @@ class BookingFormScreen extends StatefulWidget {
 class _BookingFormScreenState extends State<BookingFormScreen> {
   DateTimeRange? _range;
   bool _agreed = false;
+  String? _licence, _idCard;
 
   Future<void> _pickDates() async {
     final today = DateUtils.dateOnly(DateTime.now());
@@ -47,7 +51,10 @@ class _BookingFormScreenState extends State<BookingFormScreen> {
             context.router.replace(BookingStatusRoute(id: b.id));
         },
         builder: (context, s) => Scaffold(
-          appBar: AppBar(title: Text(t.bookVehicle)),
+          appBar: AppBar(
+            actions: const [LanguageButton()],
+            title: Text(t.bookVehicle),
+          ),
           body: ListView(
             padding: const EdgeInsets.all(AppMetrics.screenPadding),
             children: [
@@ -71,6 +78,16 @@ class _BookingFormScreenState extends State<BookingFormScreen> {
                   trailing: Text(npr(rent + v.deposit)),
                 ),
               ],
+              PhotoField(
+                label: t.licence,
+                path: _licence,
+                onPicked: (p) => setState(() => _licence = p),
+              ),
+              PhotoField(
+                label: t.idCard,
+                path: _idCard,
+                onPicked: (p) => setState(() => _idCard = p),
+              ),
               CheckboxListTile(
                 value: _agreed,
                 title: Text(t.acceptPolicies),
@@ -78,17 +95,26 @@ class _BookingFormScreenState extends State<BookingFormScreen> {
               ),
               if (s.failed) Text(t.errorUnknown),
               FilledButton(
-                onPressed: range == null || !_agreed || s.busy
+                onPressed:
+                    range == null ||
+                        !_agreed ||
+                        _licence == null ||
+                        _idCard == null ||
+                        s.busy
                     ? null
-                    : () => context.read<ActionCubit>().run(
-                        () => context.read<BookingRepository>().create(
+                    : () => context.read<ActionCubit>().run(() async {
+                        final profile = context.read<ProfileRepository>();
+                        final bookings = context.read<BookingRepository>();
+                        await profile.uploadDocument('licence', _licence!);
+                        await profile.uploadDocument('identity', _idCard!);
+                        return bookings.create(
                           v.id,
                           v.name,
                           range.start,
                           range.end,
                           rent + v.deposit,
-                        ),
-                      ),
+                        );
+                      }),
                 child: Text(t.sendRequest),
               ),
             ],
