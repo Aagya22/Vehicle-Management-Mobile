@@ -1,3 +1,4 @@
+import 'package:sawari/core/utils/terms.dart';
 import 'package:sawari/features/auth/domain/entities.dart';
 import 'package:sawari/features/auth/presentation/widgets/auth_widgets.dart';
 import 'package:sawari/features/settings/presentation/widget/language_button.dart';
@@ -55,7 +56,7 @@ class HomeScreen extends StatelessWidget {
                   children: [
                     for (final type in ['Car', 'SUV', 'Jeep', 'Bike'])
                       ActionChip(
-                        label: Text(type),
+                        label: Text(term(context, type)),
                         onPressed: () =>
                             context.navigateTo(SearchRoute(type: type)),
                       ),

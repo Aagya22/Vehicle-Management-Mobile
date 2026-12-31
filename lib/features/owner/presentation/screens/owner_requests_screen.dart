@@ -34,8 +34,9 @@ class OwnerRequestsScreen extends StatelessWidget {
             );
           }
           final list = s.data;
-          if (list == null)
+          if (list == null) {
             return const Center(child: CircularProgressIndicator());
+          }
           if (list.isEmpty) return Center(child: Text(t.noBookings));
           return ListView(
             padding: const EdgeInsets.all(AppMetrics.screenPadding),

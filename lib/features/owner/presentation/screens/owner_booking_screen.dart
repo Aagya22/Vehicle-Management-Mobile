@@ -83,8 +83,9 @@ class _OwnerBookingScreenState extends State<OwnerBookingScreen> {
               );
             }
             final r = s.data;
-            if (r == null)
+            if (r == null) {
               return const Center(child: CircularProgressIndicator());
+            }
             final dates = MaterialLocalizations.of(context);
             final handover = r.status == 'paid' || r.status == 'active';
             return ListView(

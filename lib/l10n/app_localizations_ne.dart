@@ -466,4 +466,43 @@ class AppLocalizationsNe extends AppLocalizations {
 
   @override
   String get notAdded => 'थपिएको छैन';
+
+  @override
+  String get car => 'कार';
+
+  @override
+  String get suv => 'एसयुभी';
+
+  @override
+  String get jeep => 'जिप';
+
+  @override
+  String get bike => 'बाइक';
+
+  @override
+  String get manual => 'म्यानुअल';
+
+  @override
+  String get automatic => 'अटोमेटिक';
+
+  @override
+  String get petrol => 'पेट्रोल';
+
+  @override
+  String get diesel => 'डिजेल';
+
+  @override
+  String get electric => 'विद्युतीय';
+
+  @override
+  String get maxPrice => 'अधिकतम भाडा';
+
+  @override
+  String get anyPrice => 'जुनसुकै भाडा';
+
+  @override
+  String get preview => 'सूची पूर्वावलोकन';
+
+  @override
+  String get availability => 'उपलब्ध मिति';
 }

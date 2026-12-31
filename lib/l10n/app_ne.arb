@@ -151,7 +151,20 @@
   "pendingPayments": "बाँकी भुक्तानी",
   "completedRentals": "सम्पन्न भाडा",
   "payout": "भुक्तानी लिने तरिका",
-  "notAdded": "थपिएको छैन"
+  "notAdded": "थपिएको छैन",
+  "car": "कार",
+  "suv": "एसयुभी",
+  "jeep": "जिप",
+  "bike": "बाइक",
+  "manual": "म्यानुअल",
+  "automatic": "अटोमेटिक",
+  "petrol": "पेट्रोल",
+  "diesel": "डिजेल",
+  "electric": "विद्युतीय",
+  "maxPrice": "अधिकतम भाडा",
+  "anyPrice": "जुनसुकै भाडा",
+  "preview": "सूची पूर्वावलोकन",
+  "availability": "उपलब्ध मिति"
 
 }
 

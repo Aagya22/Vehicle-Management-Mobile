@@ -466,4 +466,43 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get notAdded => 'Not added';
+
+  @override
+  String get car => 'Car';
+
+  @override
+  String get suv => 'SUV';
+
+  @override
+  String get jeep => 'Jeep';
+
+  @override
+  String get bike => 'Bike';
+
+  @override
+  String get manual => 'Manual';
+
+  @override
+  String get automatic => 'Automatic';
+
+  @override
+  String get petrol => 'Petrol';
+
+  @override
+  String get diesel => 'Diesel';
+
+  @override
+  String get electric => 'Electric';
+
+  @override
+  String get maxPrice => 'Max price';
+
+  @override
+  String get anyPrice => 'Any price';
+
+  @override
+  String get preview => 'Preview listing';
+
+  @override
+  String get availability => 'Availability dates';
 }

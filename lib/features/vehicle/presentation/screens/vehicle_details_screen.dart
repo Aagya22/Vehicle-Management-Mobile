@@ -1,3 +1,4 @@
+import 'package:sawari/core/utils/terms.dart';
 import 'package:sawari/features/auth/presentation/widgets/auth_widgets.dart';
 import 'package:sawari/features/settings/presentation/widget/language_button.dart';
 import 'package:sawari/core/navigation/app_router.dart';
@@ -34,8 +35,9 @@ class VehicleDetailsScreen extends StatelessWidget {
               ),
             );
           }
-          if (v == null)
+          if (v == null) {
             return const Center(child: CircularProgressIndicator());
+          }
           return ListView(
             padding: const EdgeInsets.all(AppMetrics.screenPadding),
             children: [
@@ -46,10 +48,10 @@ class VehicleDetailsScreen extends StatelessWidget {
               ),
               const SizedBox(height: 16),
               Text(v.name, style: Theme.of(context).textTheme.headlineSmall),
-              Text('${v.type} · ${v.city} · ★ ${v.rating}'),
+              Text('${term(context, v.type)} · ${v.city} · ★ ${v.rating}'),
               for (final (label, value) in [
-                (context.l10n.transmission, v.transmission),
-                (context.l10n.fuel, v.fuel),
+                (context.l10n.transmission, term(context, v.transmission)),
+                (context.l10n.fuel, term(context, v.fuel)),
                 (context.l10n.seats, '${v.seats}'),
                 (context.l10n.owner, v.ownerName),
                 (context.l10n.perDay, npr(v.pricePerDay)),

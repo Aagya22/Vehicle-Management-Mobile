@@ -151,7 +151,20 @@
   "pendingPayments": "Pending payments",
   "completedRentals": "Completed rentals",
   "payout": "Payout method",
-  "notAdded": "Not added"
+  "notAdded": "Not added",
+  "car": "Car",
+  "suv": "SUV",
+  "jeep": "Jeep",
+  "bike": "Bike",
+  "manual": "Manual",
+  "automatic": "Automatic",
+  "petrol": "Petrol",
+  "diesel": "Diesel",
+  "electric": "Electric",
+  "maxPrice": "Max price",
+  "anyPrice": "Any price",
+  "preview": "Preview listing",
+  "availability": "Availability dates"
 
 }
 

@@ -1,3 +1,4 @@
+import 'package:sawari/core/utils/terms.dart';
 import 'package:sawari/features/auth/presentation/widgets/auth_widgets.dart';
 import 'package:sawari/features/settings/presentation/widget/language_button.dart';
 import 'package:auto_route/auto_route.dart';
@@ -20,11 +21,17 @@ class SearchScreen extends StatefulWidget {
 class _SearchScreenState extends State<SearchScreen> {
   late String? _type = widget.type;
   String? _gear;
+  int? _max;
   bool _cheapest = false;
   late final _cubit = LoadCubit<List<Vehicle>>(_request);
 
   Future<List<Vehicle>> _request() => context.read<VehicleRepository>().search(
-    VehicleFilter(type: _type, transmission: _gear, cheapestFirst: _cheapest),
+    VehicleFilter(
+      type: _type,
+      transmission: _gear,
+      maxPrice: _max,
+      cheapestFirst: _cheapest,
+    ),
   );
 
   @override
@@ -54,7 +61,8 @@ class _SearchScreenState extends State<SearchScreen> {
     hint: Text(label),
     items: [
       DropdownMenuItem(value: null, child: Text('${context.l10n.any} $label')),
-      for (final o in options) DropdownMenuItem(value: o, child: Text(o)),
+      for (final o in options)
+        DropdownMenuItem(value: o, child: Text(term(context, o))),
     ],
     onChanged: (v) => _apply(() => set(v)),
   );
@@ -74,13 +82,32 @@ class _SearchScreenState extends State<SearchScreen> {
               spacing: 16,
               crossAxisAlignment: WrapCrossAlignment.center,
               children: [
-                _pick('type', _type, [
+                _pick(context.l10n.vehicleType, _type, [
                   'Car',
                   'SUV',
                   'Jeep',
                   'Bike',
                 ], (v) => _type = v),
-                _pick('gear', _gear, ['Manual', 'Automatic'], (v) => _gear = v),
+                _pick(context.l10n.transmission, _gear, [
+                  'Manual',
+                  'Automatic',
+                ], (v) => _gear = v),
+                DropdownButton<int?>(
+                  value: _max,
+                  hint: Text(context.l10n.maxPrice),
+                  items: [
+                    DropdownMenuItem(
+                      value: null,
+                      child: Text(context.l10n.anyPrice),
+                    ),
+                    for (final price in [3000, 5000, 8000, 10000])
+                      DropdownMenuItem(
+                        value: price,
+                        child: Text('≤ ${npr(price)}'),
+                      ),
+                  ],
+                  onChanged: (v) => _apply(() => _max = v),
+                ),
                 FilterChip(
                   label: Text(context.l10n.cheapest),
                   selected: _cheapest,

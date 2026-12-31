@@ -40,8 +40,9 @@ class FavoritesScreen extends StatelessWidget {
               ),
             );
           }
-          if (all.data == null)
+          if (all.data == null) {
             return const Center(child: CircularProgressIndicator());
+          }
           return ListView(
             padding: const EdgeInsets.all(AppMetrics.screenPadding),
             children: [

@@ -37,8 +37,9 @@ class EarningsScreen extends StatelessWidget {
                 );
               }
               final list = s.data;
-              if (list == null)
+              if (list == null) {
                 return const Center(child: CircularProgressIndicator());
+              }
               final done = list.where((r) => r.status == 'returned').toList();
               int sum(Iterable<OwnerRequest> rows) =>
                   rows.fold(0, (a, r) => a + r.amount);
